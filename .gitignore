@@ -1,0 +1,21 @@
+# Dependencias
+node_modules/
+
+# Resultados de Playwright
+test-results/
+playwright-report/
+blob-report/
+.playwright-mcp/
+
+# Base de datos local (se regenera con npm run seed)
+*.db
+*.db-journal
+*.sqlite
+
+# Variables de entorno
+.env
+
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db
+*.log
