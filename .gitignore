@@ -6,11 +6,16 @@ test-results/
 playwright-report/
 blob-report/
 .playwright-mcp/
+reports/playwright-*
+reports/logs/
 
 # Base de datos local (se regenera con npm run seed)
 *.db
 *.db-journal
 *.sqlite
+data/nominas.db.json
+data/nominas.db.json.tmp
+.test-data/
 
 # Variables de entorno
 .env

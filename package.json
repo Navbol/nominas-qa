@@ -1,0 +1,27 @@
+{
+  "name": "nominas-qa",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "description": "Aplicación local de gestión de nóminas de selecciones",
+  "scripts": {
+    "limpiar": "node scripts/limpiar.js",
+    "seed": "node scripts/seed.js",
+    "start": "node src/servidor.js",
+    "test:e2e": "node scripts/ejecutar-tests.js",
+    "test:e2e:terminal": "playwright test",
+    "test:e2e:headed": "node scripts/ejecutar-tests.js --headed",
+    "test:tablero": "node scripts/abrir-tablero.js",
+    "test:evidencias:limpiar": "node scripts/limpiar-evidencias.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "fast-xml-parser": "^5.11.1",
+    "jszip": "^3.10.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2"
+  }
+}

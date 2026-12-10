@@ -1,0 +1,418 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #17212b;
+  background: #f3f6f8;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+  line-height: 1.5;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  min-height: 42px;
+  padding: 0.55rem 1rem;
+  border: 1px solid #145b43;
+  border-radius: 0.45rem;
+  color: #fff;
+  background: #176b4f;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #10563e;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid #f0ad4e;
+  outline-offset: 2px;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.contenedor {
+  width: min(1120px, calc(100% - 2rem));
+  margin: 0 auto;
+}
+
+.encabezado {
+  padding: 2.25rem 0;
+  color: #fff;
+  background: #123d32;
+}
+
+.encabezado h1 {
+  margin: 0;
+  font-size: clamp(2rem, 4vw, 2.8rem);
+}
+
+.ceja {
+  margin: 0 0 0.3rem;
+  color: #b9e3d2;
+  font-size: 0.9rem;
+}
+
+.introduccion {
+  margin: 0.4rem 0 0;
+  color: #e2f1eb;
+}
+
+.contenido {
+  padding-top: 1.5rem;
+  padding-bottom: 3rem;
+}
+
+.pestanas {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+  border-bottom: 1px solid #ccd5dc;
+}
+
+.pestanas button {
+  border-color: transparent;
+  border-radius: 0.45rem 0.45rem 0 0;
+  color: #294239;
+  background: transparent;
+}
+
+.pestanas button[aria-selected="true"] {
+  border-color: #145b43;
+  color: #fff;
+  background: #176b4f;
+}
+
+h2 {
+  margin: 0 0 1rem;
+  font-size: 1.65rem;
+}
+
+h3 {
+  margin: 0 0 1rem;
+  font-size: 1.15rem;
+}
+
+.panel,
+.tarjeta-estadistica,
+.tarjeta-seleccion {
+  border: 1px solid #d6dee4;
+  border-radius: 0.7rem;
+  background: #fff;
+  box-shadow: 0 2px 6px rgb(22 46 62 / 5%);
+}
+
+.panel {
+  margin-bottom: 1.25rem;
+  padding: 1.25rem;
+}
+
+.panel-interior {
+  margin-top: 1.25rem;
+}
+
+.rejilla-estadisticas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 0.8rem;
+}
+
+.tarjeta-estadistica {
+  min-height: 118px;
+  padding: 1rem;
+}
+
+.tarjeta-estadistica h3 {
+  margin-bottom: 0.4rem;
+  color: #345b4d;
+  font-size: 0.98rem;
+}
+
+.tarjeta-estadistica p {
+  margin: 0;
+}
+
+.rejilla-formulario {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  align-items: end;
+  gap: 1rem;
+}
+
+.formulario-en-linea {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 1rem;
+}
+
+.campo {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.campo-flexible {
+  flex: 1 1 260px;
+}
+
+label {
+  font-weight: 650;
+}
+
+input,
+select {
+  width: 100%;
+  min-height: 42px;
+  padding: 0.5rem 0.65rem;
+  border: 1px solid #9aaab5;
+  border-radius: 0.4rem;
+  color: #17212b;
+  background: #fff;
+}
+
+.acciones-formulario {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 0.55rem;
+}
+
+.boton-secundario {
+  border-color: #8797a2;
+  color: #243746;
+  background: #fff;
+}
+
+.boton-secundario:hover {
+  background: #eaf0f3;
+}
+
+.contenedor-tabla {
+  overflow-x: auto;
+}
+
+.paginacion {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 1rem 0;
+}
+
+.paginacion span {
+  text-align: center;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+th,
+td {
+  padding: 0.7rem;
+  border-bottom: 1px solid #dce3e8;
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+
+th {
+  color: #183d32;
+  background: #edf4f0;
+}
+
+td .acciones-fila {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.boton-peligro {
+  border-color: #a52a2a;
+  background: #b53636;
+}
+
+.boton-peligro:hover {
+  background: #922626;
+}
+
+.mensaje {
+  padding: 0.8rem 1rem;
+  border-radius: 0.45rem;
+}
+
+.mensaje-exito {
+  border: 1px solid #9acdb2;
+  color: #124a32;
+  background: #e8f6ee;
+}
+
+.mensaje-error {
+  border: 1px solid #e1a5a5;
+  color: #762323;
+  background: #fff0f0;
+}
+
+.texto-vacio {
+  padding: 0.8rem;
+  color: #52616b;
+}
+
+.lista-selecciones {
+  display: grid;
+  gap: 1rem;
+}
+
+.tarjeta-seleccion {
+  padding: 1.1rem;
+}
+
+.tarjeta-seleccion h3 {
+  margin-bottom: 0.35rem;
+}
+
+.resumen-seleccion {
+  margin: 0 0 0.75rem;
+  color: #43535d;
+}
+
+.aviso-cantidad {
+  padding: 0.65rem;
+  border-left: 4px solid #c78616;
+  color: #62430b;
+  background: #fff7e3;
+}
+
+.lista-jugadores-seleccion {
+  margin: 0.35rem 0 1rem;
+  padding-left: 1.35rem;
+}
+
+.detalle-nomina {
+  margin: 0.75rem 0;
+}
+
+.detalle-nomina summary {
+  width: fit-content;
+  color: #145b43;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.formulario-renombrar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 0.55rem;
+  margin: 0.75rem 0;
+}
+
+.formulario-renombrar .campo {
+  flex: 1 1 240px;
+}
+
+.panel-edicion {
+  border-color: #7aa994;
+}
+
+.pie-pagina {
+  padding: 1.2rem 0;
+  color: #e2f1eb;
+  background: #123d32;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+@media (max-width: 620px) {
+  .pestanas {
+    gap: 0;
+  }
+
+  .pestanas button {
+    flex: 1;
+    padding-right: 0.45rem;
+    padding-left: 0.45rem;
+  }
+
+  .panel {
+    padding: 1rem;
+  }
+
+  .contenedor-tabla {
+    overflow: visible;
+  }
+
+  .contenedor-tabla table {
+    display: block;
+    width: 100%;
+    background: transparent;
+  }
+
+  .contenedor-tabla thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  .contenedor-tabla tbody {
+    display: grid;
+    width: 100%;
+    gap: 0.75rem;
+  }
+
+  .contenedor-tabla tbody tr {
+    display: block;
+    width: 100%;
+    padding: 0.55rem 0.8rem;
+    border: 1px solid #d6dee4;
+    border-radius: 0.6rem;
+    background: #fff;
+  }
+
+  .contenedor-tabla tbody td {
+    display: grid;
+    min-width: 0;
+    grid-template-columns: minmax(5.5rem, 0.4fr) minmax(0, 1fr);
+    gap: 0.65rem;
+    padding: 0.45rem 0;
+    border-bottom: 1px solid #e6ebef;
+  }
+
+  .contenedor-tabla tbody td::before {
+    content: attr(data-etiqueta);
+    color: #183d32;
+    font-weight: 650;
+  }
+
+  .contenedor-tabla tbody td:last-child {
+    border-bottom: 0;
+  }
+}

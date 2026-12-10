@@ -1,0 +1,1069 @@
+Fila original,Campo,Valor antes,Valor después,Regla aplicada
+37,Jugador,Renato Antonio ,Renato Antonio,"Limpieza de espacios, tabulaciones y espacios dobles"
+43,Jugador,Everton Silveira ,Everton Silveira,"Limpieza de espacios, tabulaciones y espacios dobles"
+44,fila completa,"[""Selección"",""Jugador"",""Posiciónónn"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+61,Jugador,Brewster ,Brewster,"Limpieza de espacios, tabulaciones y espacios dobles"
+80,Jugador,Stephenson ,Stephenson,"Limpieza de espacios, tabulaciones y espacios dobles"
+87,fila completa,"[""Selección"",""Jugador"",""Posiciónónn"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+117,Equipo,Sassuolo ,Sassuolo,"Limpieza de espacios, tabulaciones y espacios dobles"
+124,Equipo,Sassuolo ,Sassuolo,"Limpieza de espacios, tabulaciones y espacios dobles"
+130,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+131,Selección,Alemania ,Alemania,"Limpieza de espacios, tabulaciones y espacios dobles"
+132,Selección,Alemania ,Alemania,"Limpieza de espacios, tabulaciones y espacios dobles"
+133,Selección,Alemania ,Alemania,"Limpieza de espacios, tabulaciones y espacios dobles"
+134,Selección,Alemania ,Alemania,"Limpieza de espacios, tabulaciones y espacios dobles"
+135,Selección,Alemania ,Alemania,"Limpieza de espacios, tabulaciones y espacios dobles"
+136,Selección,Alemania ,Alemania,"Limpieza de espacios, tabulaciones y espacios dobles"
+137,Selección,Alemania ,Alemania,"Limpieza de espacios, tabulaciones y espacios dobles"
+138,Selección,Alemania ,Alemania,"Limpieza de espacios, tabulaciones y espacios dobles"
+139,Selección,Alemania ,Alemania,"Limpieza de espacios, tabulaciones y espacios dobles"
+140,Selección,Alemania ,Alemania,"Limpieza de espacios, tabulaciones y espacios dobles"
+141,Selección,Alemania ,Alemania,"Limpieza de espacios, tabulaciones y espacios dobles"
+142,Selección,Alemania ,Alemania,"Limpieza de espacios, tabulaciones y espacios dobles"
+143,Selección,Alemania ,Alemania,"Limpieza de espacios, tabulaciones y espacios dobles"
+144,Selección,Alemania ,Alemania,"Limpieza de espacios, tabulaciones y espacios dobles"
+145,Selección,Alemania ,Alemania,"Limpieza de espacios, tabulaciones y espacios dobles"
+146,Selección,Alemania ,Alemania,"Limpieza de espacios, tabulaciones y espacios dobles"
+147,Selección,Alemania ,Alemania,"Limpieza de espacios, tabulaciones y espacios dobles"
+148,Selección,Alemania ,Alemania,"Limpieza de espacios, tabulaciones y espacios dobles"
+149,Selección,Alemania ,Alemania,"Limpieza de espacios, tabulaciones y espacios dobles"
+150,Selección,Alemania ,Alemania,"Limpieza de espacios, tabulaciones y espacios dobles"
+151,Selección,Alemania ,Alemania,"Limpieza de espacios, tabulaciones y espacios dobles"
+152,Selección,Alemania ,Alemania,"Limpieza de espacios, tabulaciones y espacios dobles"
+153,Selección,Alemania ,Alemania,"Limpieza de espacios, tabulaciones y espacios dobles"
+154,Selección,Alemania ,Alemania,"Limpieza de espacios, tabulaciones y espacios dobles"
+155,Selección,Alemania ,Alemania,"Limpieza de espacios, tabulaciones y espacios dobles"
+156,Selección,Alemania ,Alemania,"Limpieza de espacios, tabulaciones y espacios dobles"
+157,Selección,Alemania ,Alemania,"Limpieza de espacios, tabulaciones y espacios dobles"
+158,Selección,Alemania ,Alemania,"Limpieza de espacios, tabulaciones y espacios dobles"
+159,Selección,Alemania ,Alemania,"Limpieza de espacios, tabulaciones y espacios dobles"
+160,Selección,Alemania ,Alemania,"Limpieza de espacios, tabulaciones y espacios dobles"
+161,Selección,Alemania ,Alemania,"Limpieza de espacios, tabulaciones y espacios dobles"
+162,Selección,Alemania ,Alemania,"Limpieza de espacios, tabulaciones y espacios dobles"
+163,Selección,Alemania ,Alemania,"Limpieza de espacios, tabulaciones y espacios dobles"
+164,Selección,Alemania ,Alemania,"Limpieza de espacios, tabulaciones y espacios dobles"
+165,Selección,Alemania ,Alemania,"Limpieza de espacios, tabulaciones y espacios dobles"
+166,Selección,Alemania ,Alemania,"Limpieza de espacios, tabulaciones y espacios dobles"
+167,Selección,Alemania ,Alemania,"Limpieza de espacios, tabulaciones y espacios dobles"
+168,Selección,Alemania ,Alemania,"Limpieza de espacios, tabulaciones y espacios dobles"
+169,Selección,Alemania ,Alemania,"Limpieza de espacios, tabulaciones y espacios dobles"
+170,Selección,Alemania ,Alemania,"Limpieza de espacios, tabulaciones y espacios dobles"
+171,Selección,Alemania ,Alemania,"Limpieza de espacios, tabulaciones y espacios dobles"
+172,Selección,Alemania ,Alemania,"Limpieza de espacios, tabulaciones y espacios dobles"
+173,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+186,Jugador,Ludueña ,Ludueña,"Limpieza de espacios, tabulaciones y espacios dobles"
+203,Equipo,Inter Miami CF ,Inter Miami CF,"Limpieza de espacios, tabulaciones y espacios dobles"
+216,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+243,Jugador, Fadiga,Fadiga,"Limpieza de espacios, tabulaciones y espacios dobles"
+259,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+267,Equipo,Sporting  de Lisboa,Sporting de Lisboa,"Limpieza de espacios, tabulaciones y espacios dobles"
+294,Equipo,Sunderland ,Sunderland,"Limpieza de espacios, tabulaciones y espacios dobles"
+298,Equipo,AZ Alkmaar ,AZ Alkmaar,"Limpieza de espacios, tabulaciones y espacios dobles"
+301,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+304,Equipo,Real Sociedad ,Real Sociedad,"Limpieza de espacios, tabulaciones y espacios dobles"
+320,Jugador,Martí ,Martí,"Limpieza de espacios, tabulaciones y espacios dobles"
+338,Equipo,Real Sociedad ,Real Sociedad,"Limpieza de espacios, tabulaciones y espacios dobles"
+340,Jugador, Calleja,Calleja,"Limpieza de espacios, tabulaciones y espacios dobles"
+342,Equipo,RCD Espanyolol ,RCD Espanyolol,"Limpieza de espacios, tabulaciones y espacios dobles"
+344,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+345,Selección,Paises Bajos,Países Bajos,Aplicación de data/mapeo_selecciones.json
+346,Selección,Paises Bajos,Países Bajos,Aplicación de data/mapeo_selecciones.json
+347,Selección,Paises Bajos,Países Bajos,Aplicación de data/mapeo_selecciones.json
+348,Selección,Paises Bajos,Países Bajos,Aplicación de data/mapeo_selecciones.json
+349,Jugador,Leyster ,Leyster,"Limpieza de espacios, tabulaciones y espacios dobles"
+349,Selección,Paises Bajos,Países Bajos,Aplicación de data/mapeo_selecciones.json
+350,Selección,Paises Bajos,Países Bajos,Aplicación de data/mapeo_selecciones.json
+351,Selección,Paises Bajos,Países Bajos,Aplicación de data/mapeo_selecciones.json
+352,Selección,Paises Bajos,Países Bajos,Aplicación de data/mapeo_selecciones.json
+353,Selección,Paises Bajos,Países Bajos,Aplicación de data/mapeo_selecciones.json
+354,Selección,Paises Bajos,Países Bajos,Aplicación de data/mapeo_selecciones.json
+355,Selección,Paises Bajos,Países Bajos,Aplicación de data/mapeo_selecciones.json
+356,Selección,Paises Bajos,Países Bajos,Aplicación de data/mapeo_selecciones.json
+357,Selección,Paises Bajos,Países Bajos,Aplicación de data/mapeo_selecciones.json
+358,Selección,Paises Bajos,Países Bajos,Aplicación de data/mapeo_selecciones.json
+359,Selección,Paises Bajos,Países Bajos,Aplicación de data/mapeo_selecciones.json
+360,Selección,Paises Bajos,Países Bajos,Aplicación de data/mapeo_selecciones.json
+361,Selección,Paises Bajos,Países Bajos,Aplicación de data/mapeo_selecciones.json
+362,Selección,Paises Bajos,Países Bajos,Aplicación de data/mapeo_selecciones.json
+363,Jugador,Ter Horst ,Ter Horst,"Limpieza de espacios, tabulaciones y espacios dobles"
+363,Selección,Paises Bajos,Países Bajos,Aplicación de data/mapeo_selecciones.json
+364,Selección,Paises Bajos,Países Bajos,Aplicación de data/mapeo_selecciones.json
+365,Selección,Paises Bajos,Países Bajos,Aplicación de data/mapeo_selecciones.json
+366,Selección,Paises Bajos,Países Bajos,Aplicación de data/mapeo_selecciones.json
+367,Selección,Paises Bajos,Países Bajos,Aplicación de data/mapeo_selecciones.json
+368,Selección,Paises Bajos,Países Bajos,Aplicación de data/mapeo_selecciones.json
+369,Selección,Paises Bajos,Países Bajos,Aplicación de data/mapeo_selecciones.json
+370,Selección,Paises Bajos,Países Bajos,Aplicación de data/mapeo_selecciones.json
+371,Selección,Paises Bajos,Países Bajos,Aplicación de data/mapeo_selecciones.json
+372,Selección,Paises Bajos,Países Bajos,Aplicación de data/mapeo_selecciones.json
+373,Selección,Paises Bajos,Países Bajos,Aplicación de data/mapeo_selecciones.json
+374,Selección,Paises Bajos,Países Bajos,Aplicación de data/mapeo_selecciones.json
+375,Selección,Paises Bajos,Países Bajos,Aplicación de data/mapeo_selecciones.json
+376,Selección,Paises Bajos,Países Bajos,Aplicación de data/mapeo_selecciones.json
+377,Selección,Paises Bajos,Países Bajos,Aplicación de data/mapeo_selecciones.json
+378,Selección,Paises Bajos,Países Bajos,Aplicación de data/mapeo_selecciones.json
+379,Selección,Paises Bajos,Países Bajos,Aplicación de data/mapeo_selecciones.json
+380,Selección,Paises Bajos,Países Bajos,Aplicación de data/mapeo_selecciones.json
+381,Selección,Paises Bajos,Países Bajos,Aplicación de data/mapeo_selecciones.json
+382,Selección,Paises Bajos,Países Bajos,Aplicación de data/mapeo_selecciones.json
+383,Selección,Paises Bajos,Países Bajos,Aplicación de data/mapeo_selecciones.json
+384,Selección,Paises Bajos,Países Bajos,Aplicación de data/mapeo_selecciones.json
+385,Selección,Paises Bajos,Países Bajos,Aplicación de data/mapeo_selecciones.json
+386,Selección,Paises Bajos,Países Bajos,Aplicación de data/mapeo_selecciones.json
+387,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+400,Equipo,Augsburgo ,Augsburgo,"Limpieza de espacios, tabulaciones y espacios dobles"
+424,Equipo,Ferencváros ,Ferencváros,"Limpieza de espacios, tabulaciones y espacios dobles"
+428,Jugador,Lušić ,Lušić,"Limpieza de espacios, tabulaciones y espacios dobles"
+430,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+442,Equipo,Club Brujas ,Club Brujas,"Limpieza de espacios, tabulaciones y espacios dobles"
+445,Jugador,Lundahl ,Lundahl,"Limpieza de espacios, tabulaciones y espacios dobles"
+456,Equipo,Eintracht Frankfurt ,Eintracht Frankfurt,"Limpieza de espacios, tabulaciones y espacios dobles"
+473,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+474,Selección, Portugal,Portugal,"Limpieza de espacios, tabulaciones y espacios dobles"
+475,Selección, Portugal,Portugal,"Limpieza de espacios, tabulaciones y espacios dobles"
+476,Selección, Portugal,Portugal,"Limpieza de espacios, tabulaciones y espacios dobles"
+477,Selección, Portugal,Portugal,"Limpieza de espacios, tabulaciones y espacios dobles"
+477,Equipo,Hamburgo ,Hamburgo,"Limpieza de espacios, tabulaciones y espacios dobles"
+478,Selección, Portugal,Portugal,"Limpieza de espacios, tabulaciones y espacios dobles"
+479,Selección, Portugal,Portugal,"Limpieza de espacios, tabulaciones y espacios dobles"
+480,Selección, Portugal,Portugal,"Limpieza de espacios, tabulaciones y espacios dobles"
+481,Selección, Portugal,Portugal,"Limpieza de espacios, tabulaciones y espacios dobles"
+482,Selección, Portugal,Portugal,"Limpieza de espacios, tabulaciones y espacios dobles"
+483,Selección, Portugal,Portugal,"Limpieza de espacios, tabulaciones y espacios dobles"
+484,Selección, Portugal,Portugal,"Limpieza de espacios, tabulaciones y espacios dobles"
+485,Selección, Portugal,Portugal,"Limpieza de espacios, tabulaciones y espacios dobles"
+486,Selección, Portugal,Portugal,"Limpieza de espacios, tabulaciones y espacios dobles"
+487,Selección, Portugal,Portugal,"Limpieza de espacios, tabulaciones y espacios dobles"
+488,Selección, Portugal,Portugal,"Limpieza de espacios, tabulaciones y espacios dobles"
+489,Selección, Portugal,Portugal,"Limpieza de espacios, tabulaciones y espacios dobles"
+490,Selección, Portugal,Portugal,"Limpieza de espacios, tabulaciones y espacios dobles"
+490,Jugador,Carneiro ,Carneiro,"Limpieza de espacios, tabulaciones y espacios dobles"
+491,Selección, Portugal,Portugal,"Limpieza de espacios, tabulaciones y espacios dobles"
+492,Selección, Portugal,Portugal,"Limpieza de espacios, tabulaciones y espacios dobles"
+493,Selección, Portugal,Portugal,"Limpieza de espacios, tabulaciones y espacios dobles"
+494,Selección, Portugal,Portugal,"Limpieza de espacios, tabulaciones y espacios dobles"
+495,Selección, Portugal,Portugal,"Limpieza de espacios, tabulaciones y espacios dobles"
+496,Selección, Portugal,Portugal,"Limpieza de espacios, tabulaciones y espacios dobles"
+497,Selección, Portugal,Portugal,"Limpieza de espacios, tabulaciones y espacios dobles"
+498,Selección, Portugal,Portugal,"Limpieza de espacios, tabulaciones y espacios dobles"
+499,Selección, Portugal,Portugal,"Limpieza de espacios, tabulaciones y espacios dobles"
+500,Selección, Portugal,Portugal,"Limpieza de espacios, tabulaciones y espacios dobles"
+501,Selección, Portugal,Portugal,"Limpieza de espacios, tabulaciones y espacios dobles"
+502,Selección, Portugal,Portugal,"Limpieza de espacios, tabulaciones y espacios dobles"
+503,Selección, Portugal,Portugal,"Limpieza de espacios, tabulaciones y espacios dobles"
+504,Selección, Portugal,Portugal,"Limpieza de espacios, tabulaciones y espacios dobles"
+505,Selección, Portugal,Portugal,"Limpieza de espacios, tabulaciones y espacios dobles"
+505,Equipo,A. C. Milan ,A. C. Milan,"Limpieza de espacios, tabulaciones y espacios dobles"
+506,Selección, Portugal,Portugal,"Limpieza de espacios, tabulaciones y espacios dobles"
+507,Selección, Portugal,Portugal,"Limpieza de espacios, tabulaciones y espacios dobles"
+508,Selección, Portugal,Portugal,"Limpieza de espacios, tabulaciones y espacios dobles"
+509,Selección, Portugal,Portugal,"Limpieza de espacios, tabulaciones y espacios dobles"
+510,Selección, Portugal,Portugal,"Limpieza de espacios, tabulaciones y espacios dobles"
+511,Selección, Portugal,Portugal,"Limpieza de espacios, tabulaciones y espacios dobles"
+512,Selección, Portugal,Portugal,"Limpieza de espacios, tabulaciones y espacios dobles"
+513,Selección, Portugal,Portugal,"Limpieza de espacios, tabulaciones y espacios dobles"
+514,Selección, Portugal,Portugal,"Limpieza de espacios, tabulaciones y espacios dobles"
+515,Selección, Portugal,Portugal,"Limpieza de espacios, tabulaciones y espacios dobles"
+516,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+517,Selección,Hungria,Hungría,Aplicación de data/mapeo_selecciones.json
+518,Selección,Hungria,Hungría,Aplicación de data/mapeo_selecciones.json
+519,Selección,Hungria,Hungría,Aplicación de data/mapeo_selecciones.json
+520,Selección,Hungria,Hungría,Aplicación de data/mapeo_selecciones.json
+521,Selección,Hungria,Hungría,Aplicación de data/mapeo_selecciones.json
+522,Selección,Hungria,Hungría,Aplicación de data/mapeo_selecciones.json
+523,Selección,Hungria,Hungría,Aplicación de data/mapeo_selecciones.json
+524,Selección,Hungria,Hungría,Aplicación de data/mapeo_selecciones.json
+525,Selección,Hungria,Hungría,Aplicación de data/mapeo_selecciones.json
+526,Selección,Hungria,Hungría,Aplicación de data/mapeo_selecciones.json
+527,Equipo,Vojvodina ,Vojvodina,"Limpieza de espacios, tabulaciones y espacios dobles"
+527,Selección,Hungria,Hungría,Aplicación de data/mapeo_selecciones.json
+528,Selección,Hungria,Hungría,Aplicación de data/mapeo_selecciones.json
+529,Selección,Hungria,Hungría,Aplicación de data/mapeo_selecciones.json
+530,Selección,Hungria,Hungría,Aplicación de data/mapeo_selecciones.json
+531,Selección,Hungria,Hungría,Aplicación de data/mapeo_selecciones.json
+532,Selección,Hungria,Hungría,Aplicación de data/mapeo_selecciones.json
+533,Selección,Hungria,Hungría,Aplicación de data/mapeo_selecciones.json
+534,Selección,Hungria,Hungría,Aplicación de data/mapeo_selecciones.json
+535,Selección,Hungria,Hungría,Aplicación de data/mapeo_selecciones.json
+536,Selección,Hungria,Hungría,Aplicación de data/mapeo_selecciones.json
+537,Selección,Hungria,Hungría,Aplicación de data/mapeo_selecciones.json
+538,Selección,Hungria,Hungría,Aplicación de data/mapeo_selecciones.json
+539,Selección,Hungria,Hungría,Aplicación de data/mapeo_selecciones.json
+540,Jugador,Varga ,Varga,"Limpieza de espacios, tabulaciones y espacios dobles"
+540,Selección,Hungria,Hungría,Aplicación de data/mapeo_selecciones.json
+541,Selección,Hungria,Hungría,Aplicación de data/mapeo_selecciones.json
+542,Selección,Hungria,Hungría,Aplicación de data/mapeo_selecciones.json
+543,Selección,Hungria,Hungría,Aplicación de data/mapeo_selecciones.json
+544,Selección,Hungria,Hungría,Aplicación de data/mapeo_selecciones.json
+545,Selección,Hungria,Hungría,Aplicación de data/mapeo_selecciones.json
+546,Selección,Hungria,Hungría,Aplicación de data/mapeo_selecciones.json
+547,Selección,Hungria,Hungría,Aplicación de data/mapeo_selecciones.json
+548,Selección,Hungria,Hungría,Aplicación de data/mapeo_selecciones.json
+549,Selección,Hungria,Hungría,Aplicación de data/mapeo_selecciones.json
+550,Selección,Hungria,Hungría,Aplicación de data/mapeo_selecciones.json
+551,Selección,Hungria,Hungría,Aplicación de data/mapeo_selecciones.json
+552,Jugador, Czvitkovics,Czvitkovics,"Limpieza de espacios, tabulaciones y espacios dobles"
+552,Selección,Hungria,Hungría,Aplicación de data/mapeo_selecciones.json
+553,Selección,Hungria,Hungría,Aplicación de data/mapeo_selecciones.json
+554,Selección,Hungria,Hungría,Aplicación de data/mapeo_selecciones.json
+555,Selección,Hungria,Hungría,Aplicación de data/mapeo_selecciones.json
+556,Selección,Hungria,Hungría,Aplicación de data/mapeo_selecciones.json
+557,Selección,Hungria,Hungría,Aplicación de data/mapeo_selecciones.json
+558,Selección,Hungria,Hungría,Aplicación de data/mapeo_selecciones.json
+559,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+563,Equipo,Bristol City ,Bristol City,"Limpieza de espacios, tabulaciones y espacios dobles"
+566,Jugador, Jacobs,Jacobs,"Limpieza de espacios, tabulaciones y espacios dobles"
+578,Equipo,Aston Villa ,Aston Villa,"Limpieza de espacios, tabulaciones y espacios dobles"
+593,Equipo,Benfica ,Benfica,"Limpieza de espacios, tabulaciones y espacios dobles"
+602,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+617,Equipo,Bologna ,Bologna,"Limpieza de espacios, tabulaciones y espacios dobles"
+645,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+650,Equipo,Grasshopper ,Grasshopper,"Limpieza de espacios, tabulaciones y espacios dobles"
+656,Equipo,Valencia ,Valencia,"Limpieza de espacios, tabulaciones y espacios dobles"
+681,Equipo,Stade Rennais ,Stade Rennais,"Limpieza de espacios, tabulaciones y espacios dobles"
+685,Equipo,Zúrich ,Zúrich,"Limpieza de espacios, tabulaciones y espacios dobles"
+688,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+694,Equipo,Copenhague ,Copenhague,"Limpieza de espacios, tabulaciones y espacios dobles"
+699,Equipo,Copenhague ,Copenhague,"Limpieza de espacios, tabulaciones y espacios dobles"
+707,Equipo,Brentford ,Brentford,"Limpieza de espacios, tabulaciones y espacios dobles"
+710,Jugador,Madsen ,Madsen,"Limpieza de espacios, tabulaciones y espacios dobles"
+711,Equipo,Copenhague ,Copenhague,"Limpieza de espacios, tabulaciones y espacios dobles"
+713,Equipo,Midtjylland ,Midtjylland,"Limpieza de espacios, tabulaciones y espacios dobles"
+724,Equipo,Copenhague ,Copenhague,"Limpieza de espacios, tabulaciones y espacios dobles"
+726,Equipo,Midtjylland ,Midtjylland,"Limpieza de espacios, tabulaciones y espacios dobles"
+729,Equipo,Copenhague ,Copenhague,"Limpieza de espacios, tabulaciones y espacios dobles"
+731,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+743,Equipo,Copenhague ,Copenhague,"Limpieza de espacios, tabulaciones y espacios dobles"
+774,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+791,Equipo,León ,León,"Limpieza de espacios, tabulaciones y espacios dobles"
+795,Equipo,AZ Alkmaar ,AZ Alkmaar,"Limpieza de espacios, tabulaciones y espacios dobles"
+813,Jugador, Barrera,Barrera,"Limpieza de espacios, tabulaciones y espacios dobles"
+817,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+821,Jugador, Jae-seok,Jae-seok,"Limpieza de espacios, tabulaciones y espacios dobles"
+824,Jugador, Jae-sang	,Jae-sang,"Limpieza de espacios, tabulaciones y espacios dobles"
+828,Jugador, Kyung-ho,Kyung-ho,"Limpieza de espacios, tabulaciones y espacios dobles"
+833,Jugador, In-jae,In-jae,"Limpieza de espacios, tabulaciones y espacios dobles"
+838,Jugador,Seo-jin ,Seo-jin,"Limpieza de espacios, tabulaciones y espacios dobles"
+846,Jugador, Kyu-hyun,Kyu-hyun,"Limpieza de espacios, tabulaciones y espacios dobles"
+850,Jugador, Yoon-sung,Yoon-sung,"Limpieza de espacios, tabulaciones y espacios dobles"
+856,Jugador, Yeon-joon,Yeon-joon,"Limpieza de espacios, tabulaciones y espacios dobles"
+857,Equipo,Gangwon ,Gangwon,"Limpieza de espacios, tabulaciones y espacios dobles"
+858,Jugador,	Heo Yool,Heo Yool,"Limpieza de espacios, tabulaciones y espacios dobles"
+860,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+863,Jugador,Acosta Pérez ,Acosta Pérez,"Limpieza de espacios, tabulaciones y espacios dobles"
+864,Jugador,Salguero  García,Salguero García,"Limpieza de espacios, tabulaciones y espacios dobles"
+865,Jugador,Rodas Mejía ,Rodas Mejía,"Limpieza de espacios, tabulaciones y espacios dobles"
+884,Jugador,Perilla Avila ,Perilla Avila,"Limpieza de espacios, tabulaciones y espacios dobles"
+891,Jugador,Arboleda Lucumí ,Arboleda Lucumí,"Limpieza de espacios, tabulaciones y espacios dobles"
+892,Jugador,Gonzalez  Riascos,Gonzalez Riascos,"Limpieza de espacios, tabulaciones y espacios dobles"
+899,Equipo,Gremio ,Gremio,"Limpieza de espacios, tabulaciones y espacios dobles"
+903,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+904,Selección, Estados Unidos,Estados Unidos,"Limpieza de espacios, tabulaciones y espacios dobles"
+905,Selección, Estados Unidos,Estados Unidos,"Limpieza de espacios, tabulaciones y espacios dobles"
+906,Selección, Estados Unidos,Estados Unidos,"Limpieza de espacios, tabulaciones y espacios dobles"
+907,Selección, Estados Unidos,Estados Unidos,"Limpieza de espacios, tabulaciones y espacios dobles"
+908,Selección, Estados Unidos,Estados Unidos,"Limpieza de espacios, tabulaciones y espacios dobles"
+908,Jugador,Locke ,Locke,"Limpieza de espacios, tabulaciones y espacios dobles"
+909,Selección, Estados Unidos,Estados Unidos,"Limpieza de espacios, tabulaciones y espacios dobles"
+909,Jugador,Brown ,Brown,"Limpieza de espacios, tabulaciones y espacios dobles"
+910,Selección, Estados Unidos,Estados Unidos,"Limpieza de espacios, tabulaciones y espacios dobles"
+911,Selección, Estados Unidos,Estados Unidos,"Limpieza de espacios, tabulaciones y espacios dobles"
+912,Selección, Estados Unidos,Estados Unidos,"Limpieza de espacios, tabulaciones y espacios dobles"
+913,Selección, Estados Unidos,Estados Unidos,"Limpieza de espacios, tabulaciones y espacios dobles"
+914,Selección, Estados Unidos,Estados Unidos,"Limpieza de espacios, tabulaciones y espacios dobles"
+915,Selección, Estados Unidos,Estados Unidos,"Limpieza de espacios, tabulaciones y espacios dobles"
+916,Selección, Estados Unidos,Estados Unidos,"Limpieza de espacios, tabulaciones y espacios dobles"
+917,Selección, Estados Unidos,Estados Unidos,"Limpieza de espacios, tabulaciones y espacios dobles"
+918,Selección, Estados Unidos,Estados Unidos,"Limpieza de espacios, tabulaciones y espacios dobles"
+919,Selección, Estados Unidos,Estados Unidos,"Limpieza de espacios, tabulaciones y espacios dobles"
+920,Selección, Estados Unidos,Estados Unidos,"Limpieza de espacios, tabulaciones y espacios dobles"
+921,Selección, Estados Unidos,Estados Unidos,"Limpieza de espacios, tabulaciones y espacios dobles"
+922,Selección, Estados Unidos,Estados Unidos,"Limpieza de espacios, tabulaciones y espacios dobles"
+923,Selección, Estados Unidos,Estados Unidos,"Limpieza de espacios, tabulaciones y espacios dobles"
+924,Selección, Estados Unidos,Estados Unidos,"Limpieza de espacios, tabulaciones y espacios dobles"
+925,Selección, Estados Unidos,Estados Unidos,"Limpieza de espacios, tabulaciones y espacios dobles"
+926,Selección, Estados Unidos,Estados Unidos,"Limpieza de espacios, tabulaciones y espacios dobles"
+927,Selección, Estados Unidos,Estados Unidos,"Limpieza de espacios, tabulaciones y espacios dobles"
+928,Selección, Estados Unidos,Estados Unidos,"Limpieza de espacios, tabulaciones y espacios dobles"
+929,Selección, Estados Unidos,Estados Unidos,"Limpieza de espacios, tabulaciones y espacios dobles"
+930,Selección, Estados Unidos,Estados Unidos,"Limpieza de espacios, tabulaciones y espacios dobles"
+931,Selección, Estados Unidos,Estados Unidos,"Limpieza de espacios, tabulaciones y espacios dobles"
+932,Selección, Estados Unidos,Estados Unidos,"Limpieza de espacios, tabulaciones y espacios dobles"
+933,Selección, Estados Unidos,Estados Unidos,"Limpieza de espacios, tabulaciones y espacios dobles"
+934,Selección, Estados Unidos,Estados Unidos,"Limpieza de espacios, tabulaciones y espacios dobles"
+935,Selección, Estados Unidos,Estados Unidos,"Limpieza de espacios, tabulaciones y espacios dobles"
+936,Selección, Estados Unidos,Estados Unidos,"Limpieza de espacios, tabulaciones y espacios dobles"
+937,Selección, Estados Unidos,Estados Unidos,"Limpieza de espacios, tabulaciones y espacios dobles"
+937,Equipo,AS Monaco ,AS Monaco,"Limpieza de espacios, tabulaciones y espacios dobles"
+938,Selección, Estados Unidos,Estados Unidos,"Limpieza de espacios, tabulaciones y espacios dobles"
+939,Selección, Estados Unidos,Estados Unidos,"Limpieza de espacios, tabulaciones y espacios dobles"
+940,Selección, Estados Unidos,Estados Unidos,"Limpieza de espacios, tabulaciones y espacios dobles"
+941,Selección, Estados Unidos,Estados Unidos,"Limpieza de espacios, tabulaciones y espacios dobles"
+942,Selección, Estados Unidos,Estados Unidos,"Limpieza de espacios, tabulaciones y espacios dobles"
+943,Selección, Estados Unidos,Estados Unidos,"Limpieza de espacios, tabulaciones y espacios dobles"
+944,Selección, Estados Unidos,Estados Unidos,"Limpieza de espacios, tabulaciones y espacios dobles"
+945,Selección, Estados Unidos,Estados Unidos,"Limpieza de espacios, tabulaciones y espacios dobles"
+946,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+977,Jugador,Ikhana ,Ikhana,"Limpieza de espacios, tabulaciones y espacios dobles"
+977,Equipo,Galatasaray ,Galatasaray,"Limpieza de espacios, tabulaciones y espacios dobles"
+989,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+993,Equipo,Colombe Sportive ,Colombe Sportive,"Limpieza de espacios, tabulaciones y espacios dobles"
+997,Jugador,Mbouh ,Mbouh,"Limpieza de espacios, tabulaciones y espacios dobles"
+1025,Jugador,Mouangué ,Mouangué,"Limpieza de espacios, tabulaciones y espacios dobles"
+1029,Equipo,Atromitos FC ,Atromitos FC,"Limpieza de espacios, tabulaciones y espacios dobles"
+1031,Equipo,Colombe Sportive ,Colombe Sportive,"Limpieza de espacios, tabulaciones y espacios dobles"
+1032,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+1038,Jugador, Konteye,Konteye,"Limpieza de espacios, tabulaciones y espacios dobles"
+1040,Equipo,Chelsea ,Chelsea,"Limpieza de espacios, tabulaciones y espacios dobles"
+1041,Equipo,Anderlecht ,Anderlecht,"Limpieza de espacios, tabulaciones y espacios dobles"
+1054,Equipo,Estrella Roja ,Estrella Roja,"Limpieza de espacios, tabulaciones y espacios dobles"
+1063,Equipo,Al-Nassr ,Al-Nassr,"Limpieza de espacios, tabulaciones y espacios dobles"
+1068,Equipo,PAOK Salónica ,PAOK Salónica,"Limpieza de espacios, tabulaciones y espacios dobles"
+1069,Jugador, Thioye,Thioye,"Limpieza de espacios, tabulaciones y espacios dobles"
+1075,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+1083,Jugador,Faustin ,Faustin,"Limpieza de espacios, tabulaciones y espacios dobles"
+1083,Equipo,Gil Vicente ,Gil Vicente,"Limpieza de espacios, tabulaciones y espacios dobles"
+1095,Equipo,Nottingham Forest ,Nottingham Forest,"Limpieza de espacios, tabulaciones y espacios dobles"
+1100,Equipo,Fiorentina ,Fiorentina,"Limpieza de espacios, tabulaciones y espacios dobles"
+1108,Equipo,Crystal Palace ,Crystal Palace,"Limpieza de espacios, tabulaciones y espacios dobles"
+1118,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+1122,Equipo,Maghreb Fez ,Maghreb Fez,"Limpieza de espacios, tabulaciones y espacios dobles"
+1124,Equipo,Maghreb Fez ,Maghreb Fez,"Limpieza de espacios, tabulaciones y espacios dobles"
+1142,Equipo,Bayern de Múnich ,Bayern de Múnich,"Limpieza de espacios, tabulaciones y espacios dobles"
+1145,Equipo,Sunderland ,Sunderland,"Limpieza de espacios, tabulaciones y espacios dobles"
+1149,Equipo,Olympiacos ,Olympiacos,"Limpieza de espacios, tabulaciones y espacios dobles"
+1161,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+1165,Jugador,Youssef ,Youssef,"Limpieza de espacios, tabulaciones y espacios dobles"
+1184,Equipo,Real Oviedo ,Real Oviedo,"Limpieza de espacios, tabulaciones y espacios dobles"
+1204,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+1206,Jugador,Leguizamón ,Leguizamón,"Limpieza de espacios, tabulaciones y espacios dobles"
+1208,Equipo,Barracas Central ,Barracas Central,"Limpieza de espacios, tabulaciones y espacios dobles"
+1231,Jugador,Zayas ,Zayas,"Limpieza de espacios, tabulaciones y espacios dobles"
+1242,Equipo,Wolverhampton  Wanderers,Wolverhampton Wanderers,"Limpieza de espacios, tabulaciones y espacios dobles"
+1245,Equipo,Nacional ,Nacional,"Limpieza de espacios, tabulaciones y espacios dobles"
+1247,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+1248,Jugador,Tello Alarcón ,Tello Alarcón,"Limpieza de espacios, tabulaciones y espacios dobles"
+1249,Equipo,CF Montreal ,CF Montreal,"Limpieza de espacios, tabulaciones y espacios dobles"
+1252,Jugador,Taiva ,Taiva,"Limpieza de espacios, tabulaciones y espacios dobles"
+1257,Jugador,Villarroel	,Villarroel,"Limpieza de espacios, tabulaciones y espacios dobles"
+1261,Equipo,O'Higgins ,O'Higgins,"Limpieza de espacios, tabulaciones y espacios dobles"
+1266,Equipo,	Ipswich Town,Ipswich Town,"Limpieza de espacios, tabulaciones y espacios dobles"
+1276,Jugador,Bravo Salgado ,Bravo Salgado,"Limpieza de espacios, tabulaciones y espacios dobles"
+1280,Equipo,Elche ,Elche,"Limpieza de espacios, tabulaciones y espacios dobles"
+1282,Equipo,Midtjylland ,Midtjylland,"Limpieza de espacios, tabulaciones y espacios dobles"
+1288,Jugador,Troncoso	,Troncoso,"Limpieza de espacios, tabulaciones y espacios dobles"
+1290,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+1303,Jugador,Silvey ,Silvey,"Limpieza de espacios, tabulaciones y espacios dobles"
+1316,Equipo,Sassuolo ,Sassuolo,"Limpieza de espacios, tabulaciones y espacios dobles"
+1333,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+1345,Equipo,Estrella Roja ,Estrella Roja,"Limpieza de espacios, tabulaciones y espacios dobles"
+1376,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+1385,Jugador,Ordóñez	,Ordóñez,"Limpieza de espacios, tabulaciones y espacios dobles"
+1389,Equipo,KRC Genk ,KRC Genk,"Limpieza de espacios, tabulaciones y espacios dobles"
+1392,Jugador,Vera Cisneros ,Vera Cisneros,"Limpieza de espacios, tabulaciones y espacios dobles"
+1400,Equipo,Royal Antwerp ,Royal Antwerp,"Limpieza de espacios, tabulaciones y espacios dobles"
+1419,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+1420,Selección,CostaRica,Costa Rica,Aplicación de data/mapeo_selecciones.json
+1421,Selección,CostaRica,Costa Rica,Aplicación de data/mapeo_selecciones.json
+1422,Selección,CostaRica,Costa Rica,Aplicación de data/mapeo_selecciones.json
+1423,Selección,CostaRica,Costa Rica,Aplicación de data/mapeo_selecciones.json
+1424,Selección,CostaRica,Costa Rica,Aplicación de data/mapeo_selecciones.json
+1425,Selección,CostaRica,Costa Rica,Aplicación de data/mapeo_selecciones.json
+1426,Selección,CostaRica,Costa Rica,Aplicación de data/mapeo_selecciones.json
+1427,Selección,CostaRica,Costa Rica,Aplicación de data/mapeo_selecciones.json
+1428,Selección,CostaRica,Costa Rica,Aplicación de data/mapeo_selecciones.json
+1429,Selección,CostaRica,Costa Rica,Aplicación de data/mapeo_selecciones.json
+1430,Selección,CostaRica,Costa Rica,Aplicación de data/mapeo_selecciones.json
+1431,Equipo,Real Valladolid ,Real Valladolid,"Limpieza de espacios, tabulaciones y espacios dobles"
+1431,Selección,CostaRica,Costa Rica,Aplicación de data/mapeo_selecciones.json
+1432,Selección,CostaRica,Costa Rica,Aplicación de data/mapeo_selecciones.json
+1433,Selección,CostaRica,Costa Rica,Aplicación de data/mapeo_selecciones.json
+1434,Selección,CostaRica,Costa Rica,Aplicación de data/mapeo_selecciones.json
+1435,Selección,CostaRica,Costa Rica,Aplicación de data/mapeo_selecciones.json
+1436,Jugador, Vargas  Fallas,Vargas Fallas,"Limpieza de espacios, tabulaciones y espacios dobles"
+1436,Selección,CostaRica,Costa Rica,Aplicación de data/mapeo_selecciones.json
+1437,Jugador,Garrón ,Garrón,"Limpieza de espacios, tabulaciones y espacios dobles"
+1437,Selección,CostaRica,Costa Rica,Aplicación de data/mapeo_selecciones.json
+1438,Selección,CostaRica,Costa Rica,Aplicación de data/mapeo_selecciones.json
+1439,Selección,CostaRica,Costa Rica,Aplicación de data/mapeo_selecciones.json
+1440,Selección,CostaRica,Costa Rica,Aplicación de data/mapeo_selecciones.json
+1441,Selección,CostaRica,Costa Rica,Aplicación de data/mapeo_selecciones.json
+1442,Selección,CostaRica,Costa Rica,Aplicación de data/mapeo_selecciones.json
+1443,Equipo,Deportivo  Saprissa,Deportivo Saprissa,"Limpieza de espacios, tabulaciones y espacios dobles"
+1443,Selección,CostaRica,Costa Rica,Aplicación de data/mapeo_selecciones.json
+1444,Selección,CostaRica,Costa Rica,Aplicación de data/mapeo_selecciones.json
+1445,Selección,CostaRica,Costa Rica,Aplicación de data/mapeo_selecciones.json
+1446,Selección,CostaRica,Costa Rica,Aplicación de data/mapeo_selecciones.json
+1447,Selección,CostaRica,Costa Rica,Aplicación de data/mapeo_selecciones.json
+1448,Equipo,Deportivo  Saprissa,Deportivo Saprissa,"Limpieza de espacios, tabulaciones y espacios dobles"
+1448,Selección,CostaRica,Costa Rica,Aplicación de data/mapeo_selecciones.json
+1449,Selección,CostaRica,Costa Rica,Aplicación de data/mapeo_selecciones.json
+1450,Selección,CostaRica,Costa Rica,Aplicación de data/mapeo_selecciones.json
+1451,Selección,CostaRica,Costa Rica,Aplicación de data/mapeo_selecciones.json
+1452,Jugador,Quirós ,Quirós,"Limpieza de espacios, tabulaciones y espacios dobles"
+1452,Selección,CostaRica,Costa Rica,Aplicación de data/mapeo_selecciones.json
+1453,Equipo,Deportivo  Saprissa,Deportivo Saprissa,"Limpieza de espacios, tabulaciones y espacios dobles"
+1453,Selección,CostaRica,Costa Rica,Aplicación de data/mapeo_selecciones.json
+1454,Jugador,López  Soto,López Soto,"Limpieza de espacios, tabulaciones y espacios dobles"
+1454,Selección,CostaRica,Costa Rica,Aplicación de data/mapeo_selecciones.json
+1455,Selección,CostaRica,Costa Rica,Aplicación de data/mapeo_selecciones.json
+1456,Selección,CostaRica,Costa Rica,Aplicación de data/mapeo_selecciones.json
+1457,Selección,CostaRica,Costa Rica,Aplicación de data/mapeo_selecciones.json
+1458,Selección,CostaRica,Costa Rica,Aplicación de data/mapeo_selecciones.json
+1459,Selección,CostaRica,Costa Rica,Aplicación de data/mapeo_selecciones.json
+1460,Jugador,Jiménez  Obando,Jiménez Obando,"Limpieza de espacios, tabulaciones y espacios dobles"
+1460,Selección,CostaRica,Costa Rica,Aplicación de data/mapeo_selecciones.json
+1461,Selección,CostaRica,Costa Rica,Aplicación de data/mapeo_selecciones.json
+1462,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+1463,Selección,Canada,Canadá,Aplicación de data/mapeo_selecciones.json
+1464,Selección,Canada,Canadá,Aplicación de data/mapeo_selecciones.json
+1465,Selección,Canada,Canadá,Aplicación de data/mapeo_selecciones.json
+1466,Selección,Canada,Canadá,Aplicación de data/mapeo_selecciones.json
+1467,Selección,Canada,Canadá,Aplicación de data/mapeo_selecciones.json
+1468,Selección,Canada,Canadá,Aplicación de data/mapeo_selecciones.json
+1469,Selección,Canada,Canadá,Aplicación de data/mapeo_selecciones.json
+1470,Selección,Canada,Canadá,Aplicación de data/mapeo_selecciones.json
+1471,Selección,Canada,Canadá,Aplicación de data/mapeo_selecciones.json
+1472,Selección,Canada,Canadá,Aplicación de data/mapeo_selecciones.json
+1473,Selección,Canada,Canadá,Aplicación de data/mapeo_selecciones.json
+1474,Selección,Canada,Canadá,Aplicación de data/mapeo_selecciones.json
+1475,Selección,Canada,Canadá,Aplicación de data/mapeo_selecciones.json
+1476,Selección,Canada,Canadá,Aplicación de data/mapeo_selecciones.json
+1477,Selección,Canada,Canadá,Aplicación de data/mapeo_selecciones.json
+1478,Selección,Canada,Canadá,Aplicación de data/mapeo_selecciones.json
+1479,Selección,Canada,Canadá,Aplicación de data/mapeo_selecciones.json
+1480,Selección,Canada,Canadá,Aplicación de data/mapeo_selecciones.json
+1481,Selección,Canada,Canadá,Aplicación de data/mapeo_selecciones.json
+1482,Selección,Canada,Canadá,Aplicación de data/mapeo_selecciones.json
+1483,Selección,Canada,Canadá,Aplicación de data/mapeo_selecciones.json
+1484,Equipo,Sassuolo ,Sassuolo,"Limpieza de espacios, tabulaciones y espacios dobles"
+1484,Selección,Canada,Canadá,Aplicación de data/mapeo_selecciones.json
+1485,Selección,Canada,Canadá,Aplicación de data/mapeo_selecciones.json
+1486,Equipo,Brentford ,Brentford,"Limpieza de espacios, tabulaciones y espacios dobles"
+1486,Selección,Canada,Canadá,Aplicación de data/mapeo_selecciones.json
+1487,Selección,Canada,Canadá,Aplicación de data/mapeo_selecciones.json
+1488,Selección,Canada,Canadá,Aplicación de data/mapeo_selecciones.json
+1489,Selección,Canada,Canadá,Aplicación de data/mapeo_selecciones.json
+1490,Selección,Canada,Canadá,Aplicación de data/mapeo_selecciones.json
+1491,Selección,Canada,Canadá,Aplicación de data/mapeo_selecciones.json
+1492,Selección,Canada,Canadá,Aplicación de data/mapeo_selecciones.json
+1493,Selección,Canada,Canadá,Aplicación de data/mapeo_selecciones.json
+1494,Selección,Canada,Canadá,Aplicación de data/mapeo_selecciones.json
+1495,Selección,Canada,Canadá,Aplicación de data/mapeo_selecciones.json
+1496,Selección,Canada,Canadá,Aplicación de data/mapeo_selecciones.json
+1497,Selección,Canada,Canadá,Aplicación de data/mapeo_selecciones.json
+1498,Selección,Canada,Canadá,Aplicación de data/mapeo_selecciones.json
+1499,Selección,Canada,Canadá,Aplicación de data/mapeo_selecciones.json
+1500,Selección,Canada,Canadá,Aplicación de data/mapeo_selecciones.json
+1501,Selección,Canada,Canadá,Aplicación de data/mapeo_selecciones.json
+1502,Selección,Canada,Canadá,Aplicación de data/mapeo_selecciones.json
+1503,Selección,Canada,Canadá,Aplicación de data/mapeo_selecciones.json
+1504,Selección,Canada,Canadá,Aplicación de data/mapeo_selecciones.json
+1505,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+1507,Equipo,Auckland FC ,Auckland FC,"Limpieza de espacios, tabulaciones y espacios dobles"
+1508,Jugador,Jones ,Jones,"Limpieza de espacios, tabulaciones y espacios dobles"
+1511,Jugador,Pickering ,Pickering,"Limpieza de espacios, tabulaciones y espacios dobles"
+1513,Equipo,Auckland FC ,Auckland FC,"Limpieza de espacios, tabulaciones y espacios dobles"
+1517,Equipo,Auckland FC ,Auckland FC,"Limpieza de espacios, tabulaciones y espacios dobles"
+1520,Equipo,St. Johnstone  FC,St. Johnstone FC,"Limpieza de espacios, tabulaciones y espacios dobles"
+1532,Jugador,Wiffen ,Wiffen,"Limpieza de espacios, tabulaciones y espacios dobles"
+1536,Jugador,Lee ,Lee,"Limpieza de espacios, tabulaciones y espacios dobles"
+1536,Equipo,Auckland FC ,Auckland FC,"Limpieza de espacios, tabulaciones y espacios dobles"
+1540,Equipo,Auckland FC ,Auckland FC,"Limpieza de espacios, tabulaciones y espacios dobles"
+1548,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+1556,Equipo,Inter de Miami ,Inter de Miami,"Limpieza de espacios, tabulaciones y espacios dobles"
+1558,Equipo,Portmore United ,Portmore United,"Limpieza de espacios, tabulaciones y espacios dobles"
+1570,Equipo,Portmore United ,Portmore United,"Limpieza de espacios, tabulaciones y espacios dobles"
+1589,Jugador,James  Gayle,James Gayle,"Limpieza de espacios, tabulaciones y espacios dobles"
+1591,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+1592,Selección,Noruega ,Noruega,"Limpieza de espacios, tabulaciones y espacios dobles"
+1593,Selección,Noruega ,Noruega,"Limpieza de espacios, tabulaciones y espacios dobles"
+1594,Selección,Noruega ,Noruega,"Limpieza de espacios, tabulaciones y espacios dobles"
+1595,Selección,Noruega ,Noruega,"Limpieza de espacios, tabulaciones y espacios dobles"
+1596,Selección,Noruega ,Noruega,"Limpieza de espacios, tabulaciones y espacios dobles"
+1597,Selección,Noruega ,Noruega,"Limpieza de espacios, tabulaciones y espacios dobles"
+1598,Selección,Noruega ,Noruega,"Limpieza de espacios, tabulaciones y espacios dobles"
+1599,Selección,Noruega ,Noruega,"Limpieza de espacios, tabulaciones y espacios dobles"
+1600,Selección,Noruega ,Noruega,"Limpieza de espacios, tabulaciones y espacios dobles"
+1601,Selección,Noruega ,Noruega,"Limpieza de espacios, tabulaciones y espacios dobles"
+1602,Selección,Noruega ,Noruega,"Limpieza de espacios, tabulaciones y espacios dobles"
+1603,Selección,Noruega ,Noruega,"Limpieza de espacios, tabulaciones y espacios dobles"
+1604,Selección,Noruega ,Noruega,"Limpieza de espacios, tabulaciones y espacios dobles"
+1605,Selección,Noruega ,Noruega,"Limpieza de espacios, tabulaciones y espacios dobles"
+1606,Selección,Noruega ,Noruega,"Limpieza de espacios, tabulaciones y espacios dobles"
+1607,Selección,Noruega ,Noruega,"Limpieza de espacios, tabulaciones y espacios dobles"
+1608,Selección,Noruega ,Noruega,"Limpieza de espacios, tabulaciones y espacios dobles"
+1609,Selección,Noruega ,Noruega,"Limpieza de espacios, tabulaciones y espacios dobles"
+1610,Selección,Noruega ,Noruega,"Limpieza de espacios, tabulaciones y espacios dobles"
+1611,Selección,Noruega ,Noruega,"Limpieza de espacios, tabulaciones y espacios dobles"
+1612,Selección,Noruega ,Noruega,"Limpieza de espacios, tabulaciones y espacios dobles"
+1613,Selección,Noruega ,Noruega,"Limpieza de espacios, tabulaciones y espacios dobles"
+1614,Selección,Noruega ,Noruega,"Limpieza de espacios, tabulaciones y espacios dobles"
+1614,Equipo,Sassuolo ,Sassuolo,"Limpieza de espacios, tabulaciones y espacios dobles"
+1615,Selección,Noruega ,Noruega,"Limpieza de espacios, tabulaciones y espacios dobles"
+1616,Selección,Noruega ,Noruega,"Limpieza de espacios, tabulaciones y espacios dobles"
+1616,Jugador,Nyhammer  ,Nyhammer,"Limpieza de espacios, tabulaciones y espacios dobles"
+1617,Selección,Noruega ,Noruega,"Limpieza de espacios, tabulaciones y espacios dobles"
+1618,Selección,Noruega ,Noruega,"Limpieza de espacios, tabulaciones y espacios dobles"
+1619,Selección,Noruega ,Noruega,"Limpieza de espacios, tabulaciones y espacios dobles"
+1620,Selección,Noruega ,Noruega,"Limpieza de espacios, tabulaciones y espacios dobles"
+1621,Selección,Noruega ,Noruega,"Limpieza de espacios, tabulaciones y espacios dobles"
+1622,Selección,Noruega ,Noruega,"Limpieza de espacios, tabulaciones y espacios dobles"
+1623,Selección,Noruega ,Noruega,"Limpieza de espacios, tabulaciones y espacios dobles"
+1624,Selección,Noruega ,Noruega,"Limpieza de espacios, tabulaciones y espacios dobles"
+1625,Selección,Noruega ,Noruega,"Limpieza de espacios, tabulaciones y espacios dobles"
+1626,Selección,Noruega ,Noruega,"Limpieza de espacios, tabulaciones y espacios dobles"
+1627,Selección,Noruega ,Noruega,"Limpieza de espacios, tabulaciones y espacios dobles"
+1628,Selección,Noruega ,Noruega,"Limpieza de espacios, tabulaciones y espacios dobles"
+1629,Selección,Noruega ,Noruega,"Limpieza de espacios, tabulaciones y espacios dobles"
+1630,Selección,Noruega ,Noruega,"Limpieza de espacios, tabulaciones y espacios dobles"
+1631,Selección,Noruega ,Noruega,"Limpieza de espacios, tabulaciones y espacios dobles"
+1632,Selección,Noruega ,Noruega,"Limpieza de espacios, tabulaciones y espacios dobles"
+1633,Selección,Noruega ,Noruega,"Limpieza de espacios, tabulaciones y espacios dobles"
+1634,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+1635,Selección,Escocia ,Escocia,"Limpieza de espacios, tabulaciones y espacios dobles"
+1636,Selección,Escocia ,Escocia,"Limpieza de espacios, tabulaciones y espacios dobles"
+1637,Selección,Escocia ,Escocia,"Limpieza de espacios, tabulaciones y espacios dobles"
+1638,Selección,Escocia ,Escocia,"Limpieza de espacios, tabulaciones y espacios dobles"
+1639,Selección,Escocia ,Escocia,"Limpieza de espacios, tabulaciones y espacios dobles"
+1640,Selección,Escocia ,Escocia,"Limpieza de espacios, tabulaciones y espacios dobles"
+1641,Selección,Escocia ,Escocia,"Limpieza de espacios, tabulaciones y espacios dobles"
+1642,Selección,Escocia ,Escocia,"Limpieza de espacios, tabulaciones y espacios dobles"
+1643,Selección,Escocia ,Escocia,"Limpieza de espacios, tabulaciones y espacios dobles"
+1644,Selección,Escocia ,Escocia,"Limpieza de espacios, tabulaciones y espacios dobles"
+1645,Selección,Escocia ,Escocia,"Limpieza de espacios, tabulaciones y espacios dobles"
+1646,Selección,Escocia ,Escocia,"Limpieza de espacios, tabulaciones y espacios dobles"
+1647,Selección,Escocia ,Escocia,"Limpieza de espacios, tabulaciones y espacios dobles"
+1647,Equipo,Wrexham  AFC,Wrexham AFC,"Limpieza de espacios, tabulaciones y espacios dobles"
+1648,Selección,Escocia ,Escocia,"Limpieza de espacios, tabulaciones y espacios dobles"
+1649,Selección,Escocia ,Escocia,"Limpieza de espacios, tabulaciones y espacios dobles"
+1650,Selección,Escocia ,Escocia,"Limpieza de espacios, tabulaciones y espacios dobles"
+1651,Selección,Escocia ,Escocia,"Limpieza de espacios, tabulaciones y espacios dobles"
+1652,Selección,Escocia ,Escocia,"Limpieza de espacios, tabulaciones y espacios dobles"
+1653,Selección,Escocia ,Escocia,"Limpieza de espacios, tabulaciones y espacios dobles"
+1654,Selección,Escocia ,Escocia,"Limpieza de espacios, tabulaciones y espacios dobles"
+1655,Selección,Escocia ,Escocia,"Limpieza de espacios, tabulaciones y espacios dobles"
+1656,Selección,Escocia ,Escocia,"Limpieza de espacios, tabulaciones y espacios dobles"
+1657,Selección,Escocia ,Escocia,"Limpieza de espacios, tabulaciones y espacios dobles"
+1658,Selección,Escocia ,Escocia,"Limpieza de espacios, tabulaciones y espacios dobles"
+1659,Selección,Escocia ,Escocia,"Limpieza de espacios, tabulaciones y espacios dobles"
+1660,Selección,Escocia ,Escocia,"Limpieza de espacios, tabulaciones y espacios dobles"
+1661,Selección,Escocia ,Escocia,"Limpieza de espacios, tabulaciones y espacios dobles"
+1662,Selección,Escocia ,Escocia,"Limpieza de espacios, tabulaciones y espacios dobles"
+1663,Selección,Escocia ,Escocia,"Limpieza de espacios, tabulaciones y espacios dobles"
+1663,Equipo,Bolton Wanderers ,Bolton Wanderers,"Limpieza de espacios, tabulaciones y espacios dobles"
+1664,Selección,Escocia ,Escocia,"Limpieza de espacios, tabulaciones y espacios dobles"
+1665,Selección,Escocia ,Escocia,"Limpieza de espacios, tabulaciones y espacios dobles"
+1666,Selección,Escocia ,Escocia,"Limpieza de espacios, tabulaciones y espacios dobles"
+1666,Equipo,Cagliari ,Cagliari,"Limpieza de espacios, tabulaciones y espacios dobles"
+1667,Selección,Escocia ,Escocia,"Limpieza de espacios, tabulaciones y espacios dobles"
+1668,Selección,Escocia ,Escocia,"Limpieza de espacios, tabulaciones y espacios dobles"
+1669,Selección,Escocia ,Escocia,"Limpieza de espacios, tabulaciones y espacios dobles"
+1670,Selección,Escocia ,Escocia,"Limpieza de espacios, tabulaciones y espacios dobles"
+1671,Selección,Escocia ,Escocia,"Limpieza de espacios, tabulaciones y espacios dobles"
+1672,Selección,Escocia ,Escocia,"Limpieza de espacios, tabulaciones y espacios dobles"
+1672,Jugador,Grady ,Grady,"Limpieza de espacios, tabulaciones y espacios dobles"
+1673,Selección,Escocia ,Escocia,"Limpieza de espacios, tabulaciones y espacios dobles"
+1674,Selección,Escocia ,Escocia,"Limpieza de espacios, tabulaciones y espacios dobles"
+1675,Selección,Escocia ,Escocia,"Limpieza de espacios, tabulaciones y espacios dobles"
+1676,Selección,Escocia ,Escocia,"Limpieza de espacios, tabulaciones y espacios dobles"
+1677,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+1683,Equipo,Partizán ,Partizán,"Limpieza de espacios, tabulaciones y espacios dobles"
+1695,Equipo,Partizán ,Partizán,"Limpieza de espacios, tabulaciones y espacios dobles"
+1703,Equipo,PAOK Salónica ,PAOK Salónica,"Limpieza de espacios, tabulaciones y espacios dobles"
+1705,Equipo,Partizán ,Partizán,"Limpieza de espacios, tabulaciones y espacios dobles"
+1710,Equipo,US Lecce ,US Lecce,"Limpieza de espacios, tabulaciones y espacios dobles"
+1720,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+1754,Equipo, Al-Ahli(KSA),Al-Ahli(KSA),"Limpieza de espacios, tabulaciones y espacios dobles"
+1757,Equipo, Pyramids F. C,Pyramids F. C,"Limpieza de espacios, tabulaciones y espacios dobles"
+1763,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+1786,Equipo,Lincoln City ,Lincoln City,"Limpieza de espacios, tabulaciones y espacios dobles"
+1805,Jugador,Lytovchenko ,Lytovchenko,"Limpieza de espacios, tabulaciones y espacios dobles"
+1806,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+1807,Equipo,Al-Nassr ,Al-Nassr,"Limpieza de espacios, tabulaciones y espacios dobles"
+1814,Equipo,Al-Nassr ,Al-Nassr,"Limpieza de espacios, tabulaciones y espacios dobles"
+1823,Equipo,Al-Nassr ,Al-Nassr,"Limpieza de espacios, tabulaciones y espacios dobles"
+1849,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+1853,Jugador,Marfavi ,Marfavi,"Limpieza de espacios, tabulaciones y espacios dobles"
+1863,Jugador,Veisi ,Veisi,"Limpieza de espacios, tabulaciones y espacios dobles"
+1864,Jugador,Mazaheri	,Mazaheri,"Limpieza de espacios, tabulaciones y espacios dobles"
+1866,Equipo,Paykan  fc,Paykan fc,"Limpieza de espacios, tabulaciones y espacios dobles"
+1892,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+1893,Jugador,Kyriakopoulos	,Kyriakopoulos,"Limpieza de espacios, tabulaciones y espacios dobles"
+1901,Jugador,Konstantakopoulos	,Konstantakopoulos,"Limpieza de espacios, tabulaciones y espacios dobles"
+1927,Jugador,Galanopoulos	 ,Galanopoulos,"Limpieza de espacios, tabulaciones y espacios dobles"
+1935,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+1953,Jugador, Miskovič,Miskovič,"Limpieza de espacios, tabulaciones y espacios dobles"
+1956,Equipo,Olympique de Lyon ,Olympique de Lyon,"Limpieza de espacios, tabulaciones y espacios dobles"
+1968,Equipo,TSG Hoffenheim ,TSG Hoffenheim,"Limpieza de espacios, tabulaciones y espacios dobles"
+1978,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+1979,Equipo,Sunderland ,Sunderland,"Limpieza de espacios, tabulaciones y espacios dobles"
+1980,Equipo,Wrexham  AFC,Wrexham AFC,"Limpieza de espacios, tabulaciones y espacios dobles"
+1990,Jugador,McCreesh ,McCreesh,"Limpieza de espacios, tabulaciones y espacios dobles"
+1992,Equipo,Wrexham  AFC,Wrexham AFC,"Limpieza de espacios, tabulaciones y espacios dobles"
+1994,Jugador,Crawley ,Crawley,"Limpieza de espacios, tabulaciones y espacios dobles"
+1995,Equipo,Wrexham  AFC,Wrexham AFC,"Limpieza de espacios, tabulaciones y espacios dobles"
+1999,Equipo,Bolton Wanderers ,Bolton Wanderers,"Limpieza de espacios, tabulaciones y espacios dobles"
+2001,Jugador,Wycherley	,Wycherley,"Limpieza de espacios, tabulaciones y espacios dobles"
+2011,Equipo,Wrexham  AFC,Wrexham AFC,"Limpieza de espacios, tabulaciones y espacios dobles"
+2021,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+2027,Jugador,Palacios  Vega,Palacios Vega,"Limpieza de espacios, tabulaciones y espacios dobles"
+2034,Equipo,	Burnley F. C.,Burnley F. C.,"Limpieza de espacios, tabulaciones y espacios dobles"
+2039,Equipo,Chankas ,Chankas,"Limpieza de espacios, tabulaciones y espacios dobles"
+2049,Jugador,Gonzales  Salas,Gonzales Salas,"Limpieza de espacios, tabulaciones y espacios dobles"
+2058,Jugador, Iraola Rodriguez,Iraola Rodriguez,"Limpieza de espacios, tabulaciones y espacios dobles"
+2063,Jugador,Montalva	,Montalva,"Limpieza de espacios, tabulaciones y espacios dobles"
+2064,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+2072,Jugador,Koné ,Koné,"Limpieza de espacios, tabulaciones y espacios dobles"
+2074,Jugador, Kouyaté,Kouyaté,"Limpieza de espacios, tabulaciones y espacios dobles"
+2085,Jugador,Sy ,Sy,"Limpieza de espacios, tabulaciones y espacios dobles"
+2107,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+2111,Equipo,TP Mazembe ,TP Mazembe,"Limpieza de espacios, tabulaciones y espacios dobles"
+2115,Jugador, Patou,Patou,"Limpieza de espacios, tabulaciones y espacios dobles"
+2120,Jugador,Mulamba ,Mulamba,"Limpieza de espacios, tabulaciones y espacios dobles"
+2120,Equipo,Auxerre ,Auxerre,"Limpieza de espacios, tabulaciones y espacios dobles"
+2123,Equipo,TP Mazembe ,TP Mazembe,"Limpieza de espacios, tabulaciones y espacios dobles"
+2135,Equipo,TP Mazembe ,TP Mazembe,"Limpieza de espacios, tabulaciones y espacios dobles"
+2138,Jugador, Iyembe,Iyembe,"Limpieza de espacios, tabulaciones y espacios dobles"
+2139,Equipo,Sint-Truidense-STVV ,Sint-Truidense-STVV,"Limpieza de espacios, tabulaciones y espacios dobles"
+2140,Equipo,PAOK Salónica ,PAOK Salónica,"Limpieza de espacios, tabulaciones y espacios dobles"
+2142,Jugador,Ibenge ,Ibenge,"Limpieza de espacios, tabulaciones y espacios dobles"
+2142,Equipo,Al-Faisaly F. C. ,Al-Faisaly F. C.,"Limpieza de espacios, tabulaciones y espacios dobles"
+2149,Equipo,TP Mazembe ,TP Mazembe,"Limpieza de espacios, tabulaciones y espacios dobles"
+2150,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+2151,Jugador, Šulek,Šulek,"Limpieza de espacios, tabulaciones y espacios dobles"
+2152,Equipo,	Slovan Bratislava,Slovan Bratislava,"Limpieza de espacios, tabulaciones y espacios dobles"
+2153,Jugador,Novák ,Novák,"Limpieza de espacios, tabulaciones y espacios dobles"
+2157,Equipo, Atlético de Madrid,Atlético de Madrid,"Limpieza de espacios, tabulaciones y espacios dobles"
+2162,Equipo,Lincoln City ,Lincoln City,"Limpieza de espacios, tabulaciones y espacios dobles"
+2169,Jugador,Rusnák ,Rusnák,"Limpieza de espacios, tabulaciones y espacios dobles"
+2172,Jugador,Radolský ,Radolský,"Limpieza de espacios, tabulaciones y espacios dobles"
+2193,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+2197,Jugador,Hörmann ,Hörmann,"Limpieza de espacios, tabulaciones y espacios dobles"
+2215,Jugador,Adewumi	,Adewumi,"Limpieza de espacios, tabulaciones y espacios dobles"
+2220,Equipo,Frosinone ,Frosinone,"Limpieza de espacios, tabulaciones y espacios dobles"
+2231,Jugador,Daxbacher ,Daxbacher,"Limpieza de espacios, tabulaciones y espacios dobles"
+2232,Jugador, Messerer,Messerer,"Limpieza de espacios, tabulaciones y espacios dobles"
+2236,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+2239,Jugador,Zouaoui ,Zouaoui,"Limpieza de espacios, tabulaciones y espacios dobles"
+2244,Equipo,Al-Hazem ,Al-Hazem,"Limpieza de espacios, tabulaciones y espacios dobles"
+2246,Equipo,Nantes ,Nantes,"Limpieza de espacios, tabulaciones y espacios dobles"
+2247,Jugador,Abderrazak ,Abderrazak,"Limpieza de espacios, tabulaciones y espacios dobles"
+2248,Jugador, Dagdoug,Dagdoug,"Limpieza de espacios, tabulaciones y espacios dobles"
+2254,Jugador,Mahjoub ,Mahjoub,"Limpieza de espacios, tabulaciones y espacios dobles"
+2259,Jugador, Ameur,Ameur,"Limpieza de espacios, tabulaciones y espacios dobles"
+2265,Jugador, Kayramani,Kayramani,"Limpieza de espacios, tabulaciones y espacios dobles"
+2278,Jugador, Ben Ghachem ,Ben Ghachem,"Limpieza de espacios, tabulaciones y espacios dobles"
+2279,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+2280,Selección, Panamá,Panamá,"Limpieza de espacios, tabulaciones y espacios dobles"
+2281,Selección, Panamá,Panamá,"Limpieza de espacios, tabulaciones y espacios dobles"
+2281,Equipo, Al-Fayha (KSA),Al-Fayha (KSA),"Limpieza de espacios, tabulaciones y espacios dobles"
+2282,Selección, Panamá,Panamá,"Limpieza de espacios, tabulaciones y espacios dobles"
+2282,Equipo, Sporting San Miguelito,Sporting San Miguelito,"Limpieza de espacios, tabulaciones y espacios dobles"
+2283,Selección, Panamá,Panamá,"Limpieza de espacios, tabulaciones y espacios dobles"
+2283,Jugador,Beleño  Arias,Beleño Arias,"Limpieza de espacios, tabulaciones y espacios dobles"
+2284,Selección, Panamá,Panamá,"Limpieza de espacios, tabulaciones y espacios dobles"
+2285,Selección, Panamá,Panamá,"Limpieza de espacios, tabulaciones y espacios dobles"
+2285,Jugador, López McCoy ,López McCoy,"Limpieza de espacios, tabulaciones y espacios dobles"
+2286,Selección, Panamá,Panamá,"Limpieza de espacios, tabulaciones y espacios dobles"
+2287,Selección, Panamá,Panamá,"Limpieza de espacios, tabulaciones y espacios dobles"
+2287,Jugador,Emmons ,Emmons,"Limpieza de espacios, tabulaciones y espacios dobles"
+2288,Selección, Panamá,Panamá,"Limpieza de espacios, tabulaciones y espacios dobles"
+2289,Selección, Panamá,Panamá,"Limpieza de espacios, tabulaciones y espacios dobles"
+2289,Jugador,Rodríguez Ángulo	 ,Rodríguez Ángulo,"Limpieza de espacios, tabulaciones y espacios dobles"
+2290,Selección, Panamá,Panamá,"Limpieza de espacios, tabulaciones y espacios dobles"
+2290,Equipo,Norwich City ,Norwich City,"Limpieza de espacios, tabulaciones y espacios dobles"
+2291,Selección, Panamá,Panamá,"Limpieza de espacios, tabulaciones y espacios dobles"
+2291,Jugador,Frías ,Frías,"Limpieza de espacios, tabulaciones y espacios dobles"
+2292,Selección, Panamá,Panamá,"Limpieza de espacios, tabulaciones y espacios dobles"
+2292,Equipo, Universitario,Universitario,"Limpieza de espacios, tabulaciones y espacios dobles"
+2293,Selección, Panamá,Panamá,"Limpieza de espacios, tabulaciones y espacios dobles"
+2294,Selección, Panamá,Panamá,"Limpieza de espacios, tabulaciones y espacios dobles"
+2294,Jugador, Benavides	,Benavides,"Limpieza de espacios, tabulaciones y espacios dobles"
+2295,Selección, Panamá,Panamá,"Limpieza de espacios, tabulaciones y espacios dobles"
+2295,Jugador,Melgar  Narváez,Melgar Narváez,"Limpieza de espacios, tabulaciones y espacios dobles"
+2296,Selección, Panamá,Panamá,"Limpieza de espacios, tabulaciones y espacios dobles"
+2297,Selección, Panamá,Panamá,"Limpieza de espacios, tabulaciones y espacios dobles"
+2298,Selección, Panamá,Panamá,"Limpieza de espacios, tabulaciones y espacios dobles"
+2299,Selección, Panamá,Panamá,"Limpieza de espacios, tabulaciones y espacios dobles"
+2299,Jugador,Quintero  Girón,Quintero Girón,"Limpieza de espacios, tabulaciones y espacios dobles"
+2300,Selección, Panamá,Panamá,"Limpieza de espacios, tabulaciones y espacios dobles"
+2300,Jugador, Castañeda,Castañeda,"Limpieza de espacios, tabulaciones y espacios dobles"
+2301,Selección, Panamá,Panamá,"Limpieza de espacios, tabulaciones y espacios dobles"
+2301,Jugador,Hewitt Hinestroza ,Hewitt Hinestroza,"Limpieza de espacios, tabulaciones y espacios dobles"
+2302,Selección, Panamá,Panamá,"Limpieza de espacios, tabulaciones y espacios dobles"
+2302,Jugador,Browne  Ramírez,Browne Ramírez,"Limpieza de espacios, tabulaciones y espacios dobles"
+2303,Selección, Panamá,Panamá,"Limpieza de espacios, tabulaciones y espacios dobles"
+2304,Selección, Panamá,Panamá,"Limpieza de espacios, tabulaciones y espacios dobles"
+2305,Selección, Panamá,Panamá,"Limpieza de espacios, tabulaciones y espacios dobles"
+2306,Selección, Panamá,Panamá,"Limpieza de espacios, tabulaciones y espacios dobles"
+2306,Jugador,Rodríguez  Clement,Rodríguez Clement,"Limpieza de espacios, tabulaciones y espacios dobles"
+2307,Selección, Panamá,Panamá,"Limpieza de espacios, tabulaciones y espacios dobles"
+2308,Selección, Panamá,Panamá,"Limpieza de espacios, tabulaciones y espacios dobles"
+2309,Selección, Panamá,Panamá,"Limpieza de espacios, tabulaciones y espacios dobles"
+2310,Selección, Panamá,Panamá,"Limpieza de espacios, tabulaciones y espacios dobles"
+2311,Selección, Panamá,Panamá,"Limpieza de espacios, tabulaciones y espacios dobles"
+2312,Selección, Panamá,Panamá,"Limpieza de espacios, tabulaciones y espacios dobles"
+2313,Selección, Panamá,Panamá,"Limpieza de espacios, tabulaciones y espacios dobles"
+2314,Selección, Panamá,Panamá,"Limpieza de espacios, tabulaciones y espacios dobles"
+2314,Equipo,Juárez ,Juárez,"Limpieza de espacios, tabulaciones y espacios dobles"
+2315,Selección, Panamá,Panamá,"Limpieza de espacios, tabulaciones y espacios dobles"
+2315,Jugador, Arza Hernández ,Arza Hernández,"Limpieza de espacios, tabulaciones y espacios dobles"
+2316,Selección, Panamá,Panamá,"Limpieza de espacios, tabulaciones y espacios dobles"
+2316,Jugador,Romero Pérez ,Romero Pérez,"Limpieza de espacios, tabulaciones y espacios dobles"
+2317,Selección, Panamá,Panamá,"Limpieza de espacios, tabulaciones y espacios dobles"
+2317,Jugador, Cubillas ,Cubillas,"Limpieza de espacios, tabulaciones y espacios dobles"
+2318,Selección, Panamá,Panamá,"Limpieza de espacios, tabulaciones y espacios dobles"
+2318,Jugador, Saladino Garcia,Saladino Garcia,"Limpieza de espacios, tabulaciones y espacios dobles"
+2319,Selección, Panamá,Panamá,"Limpieza de espacios, tabulaciones y espacios dobles"
+2319,Jugador,Martínez Guevara ,Martínez Guevara,"Limpieza de espacios, tabulaciones y espacios dobles"
+2320,Selección, Panamá,Panamá,"Limpieza de espacios, tabulaciones y espacios dobles"
+2321,Selección, Panamá,Panamá,"Limpieza de espacios, tabulaciones y espacios dobles"
+2322,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+2323,Jugador, Al-Haydos,Al-Haydos,"Limpieza de espacios, tabulaciones y espacios dobles"
+2324,Jugador, Hatem,Hatem,"Limpieza de espacios, tabulaciones y espacios dobles"
+2334,Jugador, Mobark,Mobark,"Limpieza de espacios, tabulaciones y espacios dobles"
+2365,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+2372,Jugador,Freese ,Freese,"Limpieza de espacios, tabulaciones y espacios dobles"
+2381,Jugador, Okon,Okon,"Limpieza de espacios, tabulaciones y espacios dobles"
+2383,Jugador, Dube,Dube,"Limpieza de espacios, tabulaciones y espacios dobles"
+2387,Jugador,Lekoloane	,Lekoloane,"Limpieza de espacios, tabulaciones y espacios dobles"
+2387,Equipo,Ipswich Town ,Ipswich Town,"Limpieza de espacios, tabulaciones y espacios dobles"
+2391,Jugador,Thobejane ,Thobejane,"Limpieza de espacios, tabulaciones y espacios dobles"
+2391,Equipo, C. D. Tondela,C. D. Tondela,"Limpieza de espacios, tabulaciones y espacios dobles"
+2396,Equipo,Houston Dynamo ,Houston Dynamo,"Limpieza de espacios, tabulaciones y espacios dobles"
+2403,Jugador, Sifumba,Sifumba,"Limpieza de espacios, tabulaciones y espacios dobles"
+2408,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+2417,Jugador,Dorovskikh	,Dorovskikh,"Limpieza de espacios, tabulaciones y espacios dobles"
+2422,Equipo, Lokomotiv Moscú,Lokomotiv Moscú,"Limpieza de espacios, tabulaciones y espacios dobles"
+2430,Jugador,Silyanov	,Silyanov,"Limpieza de espacios, tabulaciones y espacios dobles"
+2431,Jugador, Kalinsky,Kalinsky,"Limpieza de espacios, tabulaciones y espacios dobles"
+2438,Jugador,Makhmutov	,Makhmutov,"Limpieza de espacios, tabulaciones y espacios dobles"
+2440,Jugador, Lukin,Lukin,"Limpieza de espacios, tabulaciones y espacios dobles"
+2446,Jugador,Gostenin ,Gostenin,"Limpieza de espacios, tabulaciones y espacios dobles"
+2447,Equipo,AS Monaco ,AS Monaco,"Limpieza de espacios, tabulaciones y espacios dobles"
+2451,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+2452,Jugador, Gliha,Gliha,"Limpieza de espacios, tabulaciones y espacios dobles"
+2453,Equipo,HNK Rijeka ,HNK Rijeka,"Limpieza de espacios, tabulaciones y espacios dobles"
+2464,Jugador,Djuranović ,Djuranović,"Limpieza de espacios, tabulaciones y espacios dobles"
+2467,Jugador,Potočnik ,Potočnik,"Limpieza de espacios, tabulaciones y espacios dobles"
+2489,Equipo,Újpest FC ,Újpest FC,"Limpieza de espacios, tabulaciones y espacios dobles"
+2494,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+2495,Selección,Turquia,Turquía,Aplicación de data/mapeo_selecciones.json
+2496,Selección,Turquia,Turquía,Aplicación de data/mapeo_selecciones.json
+2497,Selección,Turquia,Turquía,Aplicación de data/mapeo_selecciones.json
+2498,Selección,Turquia,Turquía,Aplicación de data/mapeo_selecciones.json
+2499,Selección,Turquia,Turquía,Aplicación de data/mapeo_selecciones.json
+2500,Selección,Turquia,Turquía,Aplicación de data/mapeo_selecciones.json
+2501,Equipo,AS  Roma,AS Roma,"Limpieza de espacios, tabulaciones y espacios dobles"
+2501,Selección,Turquia,Turquía,Aplicación de data/mapeo_selecciones.json
+2502,Selección,Turquia,Turquía,Aplicación de data/mapeo_selecciones.json
+2503,Selección,Turquia,Turquía,Aplicación de data/mapeo_selecciones.json
+2504,Selección,Turquia,Turquía,Aplicación de data/mapeo_selecciones.json
+2505,Jugador, Ülvan,Ülvan,"Limpieza de espacios, tabulaciones y espacios dobles"
+2505,Selección,Turquia,Turquía,Aplicación de data/mapeo_selecciones.json
+2506,Selección,Turquia,Turquía,Aplicación de data/mapeo_selecciones.json
+2507,Selección,Turquia,Turquía,Aplicación de data/mapeo_selecciones.json
+2508,Selección,Turquia,Turquía,Aplicación de data/mapeo_selecciones.json
+2509,Equipo,Konyaspor ,Konyaspor,"Limpieza de espacios, tabulaciones y espacios dobles"
+2509,Selección,Turquia,Turquía,Aplicación de data/mapeo_selecciones.json
+2510,Selección,Turquia,Turquía,Aplicación de data/mapeo_selecciones.json
+2511,Selección,Turquia,Turquía,Aplicación de data/mapeo_selecciones.json
+2512,Jugador, Yeslirmak,Yeslirmak,"Limpieza de espacios, tabulaciones y espacios dobles"
+2512,Selección,Turquia,Turquía,Aplicación de data/mapeo_selecciones.json
+2513,Equipo,Inter de Milán ,Inter de Milán,"Limpieza de espacios, tabulaciones y espacios dobles"
+2513,Selección,Turquia,Turquía,Aplicación de data/mapeo_selecciones.json
+2514,Selección,Turquia,Turquía,Aplicación de data/mapeo_selecciones.json
+2515,Jugador,Erkan ,Erkan,"Limpieza de espacios, tabulaciones y espacios dobles"
+2515,Selección,Turquia,Turquía,Aplicación de data/mapeo_selecciones.json
+2516,Selección,Turquia,Turquía,Aplicación de data/mapeo_selecciones.json
+2517,Jugador, İçgül,İçgül,"Limpieza de espacios, tabulaciones y espacios dobles"
+2517,Selección,Turquia,Turquía,Aplicación de data/mapeo_selecciones.json
+2518,Jugador,Cihan ,Cihan,"Limpieza de espacios, tabulaciones y espacios dobles"
+2518,Selección,Turquia,Turquía,Aplicación de data/mapeo_selecciones.json
+2519,Selección,Turquia,Turquía,Aplicación de data/mapeo_selecciones.json
+2520,Selección,Turquia,Turquía,Aplicación de data/mapeo_selecciones.json
+2521,Selección,Turquia,Turquía,Aplicación de data/mapeo_selecciones.json
+2522,Selección,Turquia,Turquía,Aplicación de data/mapeo_selecciones.json
+2523,Selección,Turquia,Turquía,Aplicación de data/mapeo_selecciones.json
+2524,Selección,Turquia,Turquía,Aplicación de data/mapeo_selecciones.json
+2525,Jugador, Elmaz,Elmaz,"Limpieza de espacios, tabulaciones y espacios dobles"
+2525,Selección,Turquia,Turquía,Aplicación de data/mapeo_selecciones.json
+2526,Selección,Turquia,Turquía,Aplicación de data/mapeo_selecciones.json
+2527,Selección,Turquia,Turquía,Aplicación de data/mapeo_selecciones.json
+2528,Selección,Turquia,Turquía,Aplicación de data/mapeo_selecciones.json
+2529,Equipo,Eintracht Fráncfort ,Eintracht Fráncfort,"Limpieza de espacios, tabulaciones y espacios dobles"
+2529,Selección,Turquia,Turquía,Aplicación de data/mapeo_selecciones.json
+2530,Selección,Turquia,Turquía,Aplicación de data/mapeo_selecciones.json
+2531,Selección,Turquia,Turquía,Aplicación de data/mapeo_selecciones.json
+2532,Selección,Turquia,Turquía,Aplicación de data/mapeo_selecciones.json
+2533,Selección,Turquia,Turquía,Aplicación de data/mapeo_selecciones.json
+2534,Selección,Turquia,Turquía,Aplicación de data/mapeo_selecciones.json
+2535,Selección,Turquia,Turquía,Aplicación de data/mapeo_selecciones.json
+2536,Selección,Turquia,Turquía,Aplicación de data/mapeo_selecciones.json
+2537,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+2538,Jugador, Sabo,Sabo,"Limpieza de espacios, tabulaciones y espacios dobles"
+2540,Jugador, Seynou,Seynou,"Limpieza de espacios, tabulaciones y espacios dobles"
+2548,Equipo,Wrexham  AFC,Wrexham AFC,"Limpieza de espacios, tabulaciones y espacios dobles"
+2549,Jugador,Dargani ,Dargani,"Limpieza de espacios, tabulaciones y espacios dobles"
+2571,Equipo,San Jose Earthquakes ,San Jose Earthquakes,"Limpieza de espacios, tabulaciones y espacios dobles"
+2573,Jugador, Sampo,Sampo,"Limpieza de espacios, tabulaciones y espacios dobles"
+2580,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+2582,Jugador, Linarez Garcia,Linarez Garcia,"Limpieza de espacios, tabulaciones y espacios dobles"
+2587,Jugador,Pérez Farias ,Pérez Farias,"Limpieza de espacios, tabulaciones y espacios dobles"
+2592,Jugador, Ramírez Ferro,Ramírez Ferro,"Limpieza de espacios, tabulaciones y espacios dobles"
+2595,Jugador,Palmera Fernández ,Palmera Fernández,"Limpieza de espacios, tabulaciones y espacios dobles"
+2596,Jugador,González Villafráz ,González Villafráz,"Limpieza de espacios, tabulaciones y espacios dobles"
+2601,Equipo,FC Cincinnati ,FC Cincinnati,"Limpieza de espacios, tabulaciones y espacios dobles"
+2602,Equipo,CF Montreal ,CF Montreal,"Limpieza de espacios, tabulaciones y espacios dobles"
+2604,Jugador, Yustiz,Yustiz,"Limpieza de espacios, tabulaciones y espacios dobles"
+2605,Jugador,Osorio Castillo ,Osorio Castillo,"Limpieza de espacios, tabulaciones y espacios dobles"
+2609,Jugador, Viloria Contreras,Viloria Contreras,"Limpieza de espacios, tabulaciones y espacios dobles"
+2611,Jugador, De la Hoz,De la Hoz,"Limpieza de espacios, tabulaciones y espacios dobles"
+2615,Jugador, Vargas Colina,Vargas Colina,"Limpieza de espacios, tabulaciones y espacios dobles"
+2616,Jugador, Díaz Velásquez,Díaz Velásquez,"Limpieza de espacios, tabulaciones y espacios dobles"
+2617,Jugador, Moreno Valbuena,Moreno Valbuena,"Limpieza de espacios, tabulaciones y espacios dobles"
+2620,Jugador,Antequera ,Antequera,"Limpieza de espacios, tabulaciones y espacios dobles"
+2621,Jugador,Carrión ,Carrión,"Limpieza de espacios, tabulaciones y espacios dobles"
+2621,Equipo,Academia Puerto Cabello ,Academia Puerto Cabello,"Limpieza de espacios, tabulaciones y espacios dobles"
+2622,Jugador, Pacheco  Rivas,Pacheco Rivas,"Limpieza de espacios, tabulaciones y espacios dobles"
+2623,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+2624,Jugador,	Nilton Duarte,Nilton Duarte,"Limpieza de espacios, tabulaciones y espacios dobles"
+2626,Jugador,Marcelino Andrade ,Marcelino Andrade,"Limpieza de espacios, tabulaciones y espacios dobles"
+2630,Jugador,António Cunha ,António Cunha,"Limpieza de espacios, tabulaciones y espacios dobles"
+2633,Jugador,Kevin Varela ,Kevin Varela,"Limpieza de espacios, tabulaciones y espacios dobles"
+2634,Jugador,Eduardo da Graça ,Eduardo da Graça,"Limpieza de espacios, tabulaciones y espacios dobles"
+2635,Jugador,	Ridney  Cabral,Ridney Cabral,"Limpieza de espacios, tabulaciones y espacios dobles"
+2638,Jugador,Goncalo Semedo ,Goncalo Semedo,"Limpieza de espacios, tabulaciones y espacios dobles"
+2645,Jugador,	Wesley João,Wesley João,"Limpieza de espacios, tabulaciones y espacios dobles"
+2645,Equipo,Ludogorets ,Ludogorets,"Limpieza de espacios, tabulaciones y espacios dobles"
+2646,Jugador,Julio  dos Reis,Julio dos Reis,"Limpieza de espacios, tabulaciones y espacios dobles"
+2646,Equipo,Apollon Limassol ,Apollon Limassol,"Limpieza de espacios, tabulaciones y espacios dobles"
+2649,Jugador, Valentim  Mendes,Valentim Mendes,"Limpieza de espacios, tabulaciones y espacios dobles"
+2650,Jugador,Erikson  Moreira,Erikson Moreira,"Limpieza de espacios, tabulaciones y espacios dobles"
+2652,Equipo,CD Santa Clara ,CD Santa Clara,"Limpieza de espacios, tabulaciones y espacios dobles"
+2655,Jugador,André Mario Semedo ,André Mario Semedo,"Limpieza de espacios, tabulaciones y espacios dobles"
+2661,Equipo,FC Akron Tolyatti ,FC Akron Tolyatti,"Limpieza de espacios, tabulaciones y espacios dobles"
+2662,Jugador,Artur  Turra,Artur Turra,"Limpieza de espacios, tabulaciones y espacios dobles"
+2662,Equipo,FK  Teplice,FK Teplice,"Limpieza de espacios, tabulaciones y espacios dobles"
+2664,Equipo,Rio Ave ,Rio Ave,"Limpieza de espacios, tabulaciones y espacios dobles"
+2666,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+2667,Selección, República de Irlanda,República de Irlanda,"Limpieza de espacios, tabulaciones y espacios dobles"
+2668,Selección, República de Irlanda,República de Irlanda,"Limpieza de espacios, tabulaciones y espacios dobles"
+2668,Equipo,Shamrock Rovers ,Shamrock Rovers,"Limpieza de espacios, tabulaciones y espacios dobles"
+2669,Selección, República de Irlanda,República de Irlanda,"Limpieza de espacios, tabulaciones y espacios dobles"
+2670,Selección, República de Irlanda,República de Irlanda,"Limpieza de espacios, tabulaciones y espacios dobles"
+2671,Selección, República de Irlanda,República de Irlanda,"Limpieza de espacios, tabulaciones y espacios dobles"
+2672,Selección, República de Irlanda,República de Irlanda,"Limpieza de espacios, tabulaciones y espacios dobles"
+2673,Selección, República de Irlanda,República de Irlanda,"Limpieza de espacios, tabulaciones y espacios dobles"
+2674,Selección, República de Irlanda,República de Irlanda,"Limpieza de espacios, tabulaciones y espacios dobles"
+2674,Jugador, Farrell,Farrell,"Limpieza de espacios, tabulaciones y espacios dobles"
+2675,Selección, República de Irlanda,República de Irlanda,"Limpieza de espacios, tabulaciones y espacios dobles"
+2676,Selección, República de Irlanda,República de Irlanda,"Limpieza de espacios, tabulaciones y espacios dobles"
+2677,Selección, República de Irlanda,República de Irlanda,"Limpieza de espacios, tabulaciones y espacios dobles"
+2678,Selección, República de Irlanda,República de Irlanda,"Limpieza de espacios, tabulaciones y espacios dobles"
+2679,Selección, República de Irlanda,República de Irlanda,"Limpieza de espacios, tabulaciones y espacios dobles"
+2680,Selección, República de Irlanda,República de Irlanda,"Limpieza de espacios, tabulaciones y espacios dobles"
+2681,Selección, República de Irlanda,República de Irlanda,"Limpieza de espacios, tabulaciones y espacios dobles"
+2681,Equipo,Shamrock Rovers ,Shamrock Rovers,"Limpieza de espacios, tabulaciones y espacios dobles"
+2682,Selección, República de Irlanda,República de Irlanda,"Limpieza de espacios, tabulaciones y espacios dobles"
+2683,Selección, República de Irlanda,República de Irlanda,"Limpieza de espacios, tabulaciones y espacios dobles"
+2684,Selección, República de Irlanda,República de Irlanda,"Limpieza de espacios, tabulaciones y espacios dobles"
+2685,Selección, República de Irlanda,República de Irlanda,"Limpieza de espacios, tabulaciones y espacios dobles"
+2685,Jugador, Murray,Murray,"Limpieza de espacios, tabulaciones y espacios dobles"
+2686,Selección, República de Irlanda,República de Irlanda,"Limpieza de espacios, tabulaciones y espacios dobles"
+2687,Selección, República de Irlanda,República de Irlanda,"Limpieza de espacios, tabulaciones y espacios dobles"
+2688,Selección, República de Irlanda,República de Irlanda,"Limpieza de espacios, tabulaciones y espacios dobles"
+2689,Selección, República de Irlanda,República de Irlanda,"Limpieza de espacios, tabulaciones y espacios dobles"
+2690,Selección, República de Irlanda,República de Irlanda,"Limpieza de espacios, tabulaciones y espacios dobles"
+2691,Selección, República de Irlanda,República de Irlanda,"Limpieza de espacios, tabulaciones y espacios dobles"
+2692,Selección, República de Irlanda,República de Irlanda,"Limpieza de espacios, tabulaciones y espacios dobles"
+2693,Selección, República de Irlanda,República de Irlanda,"Limpieza de espacios, tabulaciones y espacios dobles"
+2694,Selección, República de Irlanda,República de Irlanda,"Limpieza de espacios, tabulaciones y espacios dobles"
+2694,Equipo,Shamrock Rovers ,Shamrock Rovers,"Limpieza de espacios, tabulaciones y espacios dobles"
+2695,Selección, República de Irlanda,República de Irlanda,"Limpieza de espacios, tabulaciones y espacios dobles"
+2696,Selección, República de Irlanda,República de Irlanda,"Limpieza de espacios, tabulaciones y espacios dobles"
+2696,Jugador, McEleney,McEleney,"Limpieza de espacios, tabulaciones y espacios dobles"
+2697,Selección, República de Irlanda,República de Irlanda,"Limpieza de espacios, tabulaciones y espacios dobles"
+2697,Equipo,Ipswich Town ,Ipswich Town,"Limpieza de espacios, tabulaciones y espacios dobles"
+2698,Selección, República de Irlanda,República de Irlanda,"Limpieza de espacios, tabulaciones y espacios dobles"
+2699,Selección, República de Irlanda,República de Irlanda,"Limpieza de espacios, tabulaciones y espacios dobles"
+2700,Selección, República de Irlanda,República de Irlanda,"Limpieza de espacios, tabulaciones y espacios dobles"
+2701,Selección, República de Irlanda,República de Irlanda,"Limpieza de espacios, tabulaciones y espacios dobles"
+2702,Selección, República de Irlanda,República de Irlanda,"Limpieza de espacios, tabulaciones y espacios dobles"
+2703,Selección, República de Irlanda,República de Irlanda,"Limpieza de espacios, tabulaciones y espacios dobles"
+2704,Selección, República de Irlanda,República de Irlanda,"Limpieza de espacios, tabulaciones y espacios dobles"
+2705,Selección, República de Irlanda,República de Irlanda,"Limpieza de espacios, tabulaciones y espacios dobles"
+2706,Selección, República de Irlanda,República de Irlanda,"Limpieza de espacios, tabulaciones y espacios dobles"
+2707,Selección, República de Irlanda,República de Irlanda,"Limpieza de espacios, tabulaciones y espacios dobles"
+2708,Selección, República de Irlanda,República de Irlanda,"Limpieza de espacios, tabulaciones y espacios dobles"
+2708,Jugador, Noonan,Noonan,"Limpieza de espacios, tabulaciones y espacios dobles"
+2709,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+2710,Selección,	Rumania,Rumania,"Limpieza de espacios, tabulaciones y espacios dobles"
+2711,Selección,	Rumania,Rumania,"Limpieza de espacios, tabulaciones y espacios dobles"
+2712,Selección,	Rumania,Rumania,"Limpieza de espacios, tabulaciones y espacios dobles"
+2713,Selección,	Rumania,Rumania,"Limpieza de espacios, tabulaciones y espacios dobles"
+2714,Selección,	Rumania,Rumania,"Limpieza de espacios, tabulaciones y espacios dobles"
+2714,Jugador,Georgescu	,Georgescu,"Limpieza de espacios, tabulaciones y espacios dobles"
+2715,Selección,	Rumania,Rumania,"Limpieza de espacios, tabulaciones y espacios dobles"
+2716,Selección,	Rumania,Rumania,"Limpieza de espacios, tabulaciones y espacios dobles"
+2717,Selección,	Rumania,Rumania,"Limpieza de espacios, tabulaciones y espacios dobles"
+2717,Jugador,Moldovan ,Moldovan,"Limpieza de espacios, tabulaciones y espacios dobles"
+2718,Selección,	Rumania,Rumania,"Limpieza de espacios, tabulaciones y espacios dobles"
+2718,Jugador,	Popescu,Popescu,"Limpieza de espacios, tabulaciones y espacios dobles"
+2719,Selección,	Rumania,Rumania,"Limpieza de espacios, tabulaciones y espacios dobles"
+2720,Selección,	Rumania,Rumania,"Limpieza de espacios, tabulaciones y espacios dobles"
+2721,Selección,	Rumania,Rumania,"Limpieza de espacios, tabulaciones y espacios dobles"
+2721,Equipo,Universitatea Craiova ,Universitatea Craiova,"Limpieza de espacios, tabulaciones y espacios dobles"
+2722,Selección,	Rumania,Rumania,"Limpieza de espacios, tabulaciones y espacios dobles"
+2723,Selección,	Rumania,Rumania,"Limpieza de espacios, tabulaciones y espacios dobles"
+2724,Selección,	Rumania,Rumania,"Limpieza de espacios, tabulaciones y espacios dobles"
+2725,Selección,	Rumania,Rumania,"Limpieza de espacios, tabulaciones y espacios dobles"
+2726,Selección,	Rumania,Rumania,"Limpieza de espacios, tabulaciones y espacios dobles"
+2726,Jugador, Căpușă,Căpușă,"Limpieza de espacios, tabulaciones y espacios dobles"
+2727,Selección,	Rumania,Rumania,"Limpieza de espacios, tabulaciones y espacios dobles"
+2728,Selección,	Rumania,Rumania,"Limpieza de espacios, tabulaciones y espacios dobles"
+2729,Selección,	Rumania,Rumania,"Limpieza de espacios, tabulaciones y espacios dobles"
+2729,Equipo,Universitatea Craiova ,Universitatea Craiova,"Limpieza de espacios, tabulaciones y espacios dobles"
+2730,Selección,	Rumania,Rumania,"Limpieza de espacios, tabulaciones y espacios dobles"
+2731,Selección,	Rumania,Rumania,"Limpieza de espacios, tabulaciones y espacios dobles"
+2732,Selección,	Rumania,Rumania,"Limpieza de espacios, tabulaciones y espacios dobles"
+2733,Selección,	Rumania,Rumania,"Limpieza de espacios, tabulaciones y espacios dobles"
+2733,Jugador, Onea,Onea,"Limpieza de espacios, tabulaciones y espacios dobles"
+2734,Selección,	Rumania,Rumania,"Limpieza de espacios, tabulaciones y espacios dobles"
+2735,Selección,	Rumania,Rumania,"Limpieza de espacios, tabulaciones y espacios dobles"
+2736,Selección,	Rumania,Rumania,"Limpieza de espacios, tabulaciones y espacios dobles"
+2737,Selección,	Rumania,Rumania,"Limpieza de espacios, tabulaciones y espacios dobles"
+2738,Selección,	Rumania,Rumania,"Limpieza de espacios, tabulaciones y espacios dobles"
+2738,Equipo,Universitatea Craiova ,Universitatea Craiova,"Limpieza de espacios, tabulaciones y espacios dobles"
+2739,Selección,	Rumania,Rumania,"Limpieza de espacios, tabulaciones y espacios dobles"
+2740,Selección,	Rumania,Rumania,"Limpieza de espacios, tabulaciones y espacios dobles"
+2740,Equipo,Çaykur Rizespor ,Çaykur Rizespor,"Limpieza de espacios, tabulaciones y espacios dobles"
+2741,Selección,	Rumania,Rumania,"Limpieza de espacios, tabulaciones y espacios dobles"
+2742,Selección,	Rumania,Rumania,"Limpieza de espacios, tabulaciones y espacios dobles"
+2743,Selección,	Rumania,Rumania,"Limpieza de espacios, tabulaciones y espacios dobles"
+2744,Selección,	Rumania,Rumania,"Limpieza de espacios, tabulaciones y espacios dobles"
+2745,Selección,	Rumania,Rumania,"Limpieza de espacios, tabulaciones y espacios dobles"
+2746,Selección,	Rumania,Rumania,"Limpieza de espacios, tabulaciones y espacios dobles"
+2747,Selección,	Rumania,Rumania,"Limpieza de espacios, tabulaciones y espacios dobles"
+2748,Selección,	Rumania,Rumania,"Limpieza de espacios, tabulaciones y espacios dobles"
+2749,Selección,	Rumania,Rumania,"Limpieza de espacios, tabulaciones y espacios dobles"
+2750,Selección,	Rumania,Rumania,"Limpieza de espacios, tabulaciones y espacios dobles"
+2751,Selección,	Rumania,Rumania,"Limpieza de espacios, tabulaciones y espacios dobles"
+2752,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+2753,Jugador, Al Qasimi,Al Qasimi,"Limpieza de espacios, tabulaciones y espacios dobles"
+2757,Equipo,Al Wasl ,Al Wasl,"Limpieza de espacios, tabulaciones y espacios dobles"
+2763,Jugador, Al-Mazmi,Al-Mazmi,"Limpieza de espacios, tabulaciones y espacios dobles"
+2764,Equipo,Al Wasl ,Al Wasl,"Limpieza de espacios, tabulaciones y espacios dobles"
+2766,Jugador, Eisa,Eisa,"Limpieza de espacios, tabulaciones y espacios dobles"
+2766,Equipo,Al Wasl ,Al Wasl,"Limpieza de espacios, tabulaciones y espacios dobles"
+2770,Jugador,Al Shehhi ,Al Shehhi,"Limpieza de espacios, tabulaciones y espacios dobles"
+2772,Jugador, Al-Ghassani,Al-Ghassani,"Limpieza de espacios, tabulaciones y espacios dobles"
+2775,Jugador,Federico  Garzino,Federico Garzino,"Limpieza de espacios, tabulaciones y espacios dobles"
+2776,Jugador, Abdulla,Abdulla,"Limpieza de espacios, tabulaciones y espacios dobles"
+2778,Jugador, Ibrahim,Ibrahim,"Limpieza de espacios, tabulaciones y espacios dobles"
+2781,Jugador, Jalaf,Jalaf,"Limpieza de espacios, tabulaciones y espacios dobles"
+2782,Jugador,Al Farsi ,Al Farsi,"Limpieza de espacios, tabulaciones y espacios dobles"
+2789,Jugador,Saeed ,Saeed,"Limpieza de espacios, tabulaciones y espacios dobles"
+2795,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+2799,Jugador, Ribić,Ribić,"Limpieza de espacios, tabulaciones y espacios dobles"
+2802,Equipo,Atalanta ,Atalanta,"Limpieza de espacios, tabulaciones y espacios dobles"
+2810,Jugador,Jagodić ,Jagodić,"Limpieza de espacios, tabulaciones y espacios dobles"
+2812,Jugador,Šešlija ,Šešlija,"Limpieza de espacios, tabulaciones y espacios dobles"
+2833,Jugador,Nikić ,Nikić,"Limpieza de espacios, tabulaciones y espacios dobles"
+2835,Jugador,Zizovic ,Zizovic,"Limpieza de espacios, tabulaciones y espacios dobles"
+2837,Jugador, Milak,Milak,"Limpieza de espacios, tabulaciones y espacios dobles"
+2837,Equipo,FK Željezničar ,FK Željezničar,"Limpieza de espacios, tabulaciones y espacios dobles"
+2838,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+2844,Equipo,Fram Reykjavík ,Fram Reykjavík,"Limpieza de espacios, tabulaciones y espacios dobles"
+2847,Equipo,IK Sirius ,IK Sirius,"Limpieza de espacios, tabulaciones y espacios dobles"
+2848,Equipo,Genoa ,Genoa,"Limpieza de espacios, tabulaciones y espacios dobles"
+2860,Jugador,Thorbjörnsson ,Thorbjörnsson,"Limpieza de espacios, tabulaciones y espacios dobles"
+2868,Equipo,Fram Reykjavík ,Fram Reykjavík,"Limpieza de espacios, tabulaciones y espacios dobles"
+2872,Jugador,Ólafsson ,Ólafsson,"Limpieza de espacios, tabulaciones y espacios dobles"
+2878,Equipo,Vålerenga ,Vålerenga,"Limpieza de espacios, tabulaciones y espacios dobles"
+2881,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+2890,Jugador,Al-Yamani ,Al-Yamani,"Limpieza de espacios, tabulaciones y espacios dobles"
+2890,Equipo,Al-Faisaly SC ,Al-Faisaly SC,"Limpieza de espacios, tabulaciones y espacios dobles"
+2891,Equipo,FC Seúl ,FC Seúl,"Limpieza de espacios, tabulaciones y espacios dobles"
+2901,Jugador, Al-Awawdeh,Al-Awawdeh,"Limpieza de espacios, tabulaciones y espacios dobles"
+2901,Equipo,Al-Faisaly SC ,Al-Faisaly SC,"Limpieza de espacios, tabulaciones y espacios dobles"
+2903,Equipo,Al Wihdat ,Al Wihdat,"Limpieza de espacios, tabulaciones y espacios dobles"
+2909,Equipo,Al-Faisaly SC ,Al-Faisaly SC,"Limpieza de espacios, tabulaciones y espacios dobles"
+2910,Jugador,Hassan ,Hassan,"Limpieza de espacios, tabulaciones y espacios dobles"
+2912,Equipo,Al-Faisaly SC ,Al-Faisaly SC,"Limpieza de espacios, tabulaciones y espacios dobles"
+2919,Equipo,Al-Faisaly SC ,Al-Faisaly SC,"Limpieza de espacios, tabulaciones y espacios dobles"
+2922,Jugador, Al-Bes,Al-Bes,"Limpieza de espacios, tabulaciones y espacios dobles"
+2924,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+2925,Jugador,Cabrera  Quispe,Cabrera Quispe,"Limpieza de espacios, tabulaciones y espacios dobles"
+2926,Jugador, Veizaga,Veizaga,"Limpieza de espacios, tabulaciones y espacios dobles"
+2926,Equipo,The Strongest ,The Strongest,"Limpieza de espacios, tabulaciones y espacios dobles"
+2930,Jugador,Ribera  Guzmán,Ribera Guzmán,"Limpieza de espacios, tabulaciones y espacios dobles"
+2931,Jugador,Briceño  Paz,Briceño Paz,"Limpieza de espacios, tabulaciones y espacios dobles"
+2934,Jugador, Sánchez  Zenteno ,Sánchez Zenteno,"Limpieza de espacios, tabulaciones y espacios dobles"
+2936,Jugador, Vaca  Saavedra,Vaca Saavedra,"Limpieza de espacios, tabulaciones y espacios dobles"
+2937,Equipo,The Strongest ,The Strongest,"Limpieza de espacios, tabulaciones y espacios dobles"
+2941,Jugador,Añez Molina  ,Añez Molina,"Limpieza de espacios, tabulaciones y espacios dobles"
+2957,Jugador,Córdova Baldivieso ,Córdova Baldivieso,"Limpieza de espacios, tabulaciones y espacios dobles"
+2960,Jugador,Fernández  Rojas,Fernández Rojas,"Limpieza de espacios, tabulaciones y espacios dobles"
+2965,Jugador,Justiniano ,Justiniano,"Limpieza de espacios, tabulaciones y espacios dobles"
+2967,fila completa,"[""Selección"",""Jugador"",""Posición"",""Edad"",""Equipo""]",,Eliminación de encabezado repetido
+2971,Jugador,Medina  Flores,Medina Flores,"Limpieza de espacios, tabulaciones y espacios dobles"
+2972,Jugador,Ramírez Sánchez ,Ramírez Sánchez,"Limpieza de espacios, tabulaciones y espacios dobles"
+2974,Equipo,Rubín Kazán ,Rubín Kazán,"Limpieza de espacios, tabulaciones y espacios dobles"
+2975,Jugador, Berríos,Berríos,"Limpieza de espacios, tabulaciones y espacios dobles"
+2976,Jugador, Aguilar Suazo,Aguilar Suazo,"Limpieza de espacios, tabulaciones y espacios dobles"
+2980,Jugador, Fiallos Chávez ,Fiallos Chávez,"Limpieza de espacios, tabulaciones y espacios dobles"
+2983,Jugador,Enamorado ,Enamorado,"Limpieza de espacios, tabulaciones y espacios dobles"
+2987,Jugador, Fúnez  Rodríguez,Fúnez Rodríguez,"Limpieza de espacios, tabulaciones y espacios dobles"
+2990,Jugador,Moya Pérez ,Moya Pérez,"Limpieza de espacios, tabulaciones y espacios dobles"
+2995,Jugador, López Amaya,López Amaya,"Limpieza de espacios, tabulaciones y espacios dobles"
+2999,Jugador, Izaguirre,Izaguirre,"Limpieza de espacios, tabulaciones y espacios dobles"
+3006,Jugador, Bográn,Bográn,"Limpieza de espacios, tabulaciones y espacios dobles"
+3009,Jugador, Lobo Santos,Lobo Santos,"Limpieza de espacios, tabulaciones y espacios dobles"
+5,Equipo,Atletico Mineiro,Atlético Mineiro,"Unificación automática por espacios, mayúsculas o tildes"
+37,Equipo,Gremio,Grêmio,"Unificación automática por espacios, mayúsculas o tildes"
+260,Equipo,Gremio,Grêmio,"Unificación automática por espacios, mayúsculas o tildes"
+899,Equipo,Gremio,Grêmio,"Unificación automática por espacios, mayúsculas o tildes"
+2041,Equipo,Gremio,Grêmio,"Unificación automática por espacios, mayúsculas o tildes"
+186,Equipo,Atletico de Madrid,Atlético de Madrid,"Unificación automática por espacios, mayúsculas o tildes"
+194,Equipo,Atletico de Madrid,Atlético de Madrid,"Unificación automática por espacios, mayúsculas o tildes"
+205,Equipo,Atletico de Madrid,Atlético de Madrid,"Unificación automática por espacios, mayúsculas o tildes"
+236,Equipo,Atletico de Madrid,Atlético de Madrid,"Unificación automática por espacios, mayúsculas o tildes"
+634,Equipo,Atletico de Madrid,Atlético de Madrid,"Unificación automática por espacios, mayúsculas o tildes"
+710,Equipo,Atletico de Madrid,Atlético de Madrid,"Unificación automática por espacios, mayúsculas o tildes"
+873,Equipo,Atletico de Madrid,Atlético de Madrid,"Unificación automática por espacios, mayúsculas o tildes"
+1624,Equipo,Atletico de Madrid,Atlético de Madrid,"Unificación automática por espacios, mayúsculas o tildes"
+435,Equipo,Malmo,Malmö,"Unificación automática por espacios, mayúsculas o tildes"
+448,Equipo,Malmo,Malmö,"Unificación automática por espacios, mayúsculas o tildes"
+985,Equipo,Vitória Guimaraes,Vitória Guimarães,"Unificación automática por espacios, mayúsculas o tildes"
+1368,Equipo,Viktoria Plzen,Viktoria Plzeň,"Unificación automática por espacios, mayúsculas o tildes"
+1955,Equipo,Viktoria Plzen,Viktoria Plzeň,"Unificación automática por espacios, mayúsculas o tildes"
+1963,Equipo,Viktoria Plzen,Viktoria Plzeň,"Unificación automática por espacios, mayúsculas o tildes"
+1971,Equipo,Viktoria Plzen,Viktoria Plzeň,"Unificación automática por espacios, mayúsculas o tildes"
+1977,Equipo,Viktoria Plzen,Viktoria Plzeň,"Unificación automática por espacios, mayúsculas o tildes"
+2816,Equipo,Viktoria Plzen,Viktoria Plzeň,"Unificación automática por espacios, mayúsculas o tildes"
+577,Equipo,Union Saint-Gilloise,Unión Saint-Gilloise,"Unificación automática por espacios, mayúsculas o tildes"
+1744,Equipo,Union Saint-Gilloise,Unión Saint-Gilloise,"Unificación automática por espacios, mayúsculas o tildes"
+1961,Equipo,Union Saint-Gilloise,Unión Saint-Gilloise,"Unificación automática por espacios, mayúsculas o tildes"
+2538,Equipo,Union Saint-Gilloise,Unión Saint-Gilloise,"Unificación automática por espacios, mayúsculas o tildes"
+2711,Equipo,Pogon Szczecin,Pogoń Szczecin,"Unificación automática por espacios, mayúsculas o tildes"
+1417,Equipo,Independiente del Valle,Independiente Del Valle,"Unificación automática por espacios, mayúsculas o tildes"
+877,Equipo,Atletico Nacional,Atlético Nacional,"Unificación automática por espacios, mayúsculas o tildes"
+921,Equipo,San Jose Earthquakes,San José Earthquakes,"Unificación automática por espacios, mayúsculas o tildes"
+1324,Equipo,San Jose Earthquakes,San José Earthquakes,"Unificación automática por espacios, mayúsculas o tildes"
+2571,Equipo,San Jose Earthquakes,San José Earthquakes,"Unificación automática por espacios, mayúsculas o tildes"
+2096,Equipo,Genclerbirligi,Gençlerbirliği,"Unificación automática por espacios, mayúsculas o tildes"
+2750,Equipo,UD Almeria,UD Almería,"Unificación automática por espacios, mayúsculas o tildes"
+1077,Equipo,Caykur Rizespor,Çaykur Rizespor,"Unificación automática por espacios, mayúsculas o tildes"
+2074,Equipo,Caykur Rizespor,Çaykur Rizespor,"Unificación automática por espacios, mayúsculas o tildes"
+1241,Equipo,Cerro porteño,Cerro Porteño,"Unificación automática por espacios, mayúsculas o tildes"
+1249,Equipo,CF Montreal,CF Montréal,"Unificación automática por espacios, mayúsculas o tildes"
+2602,Equipo,CF Montreal,CF Montréal,"Unificación automática por espacios, mayúsculas o tildes"
+1251,Equipo,Universidad Catolica,Universidad Católica,"Unificación automática por espacios, mayúsculas o tildes"
+1259,Equipo,Universidad Catolica,Universidad Católica,"Unificación automática por espacios, mayúsculas o tildes"
+1276,Equipo,Universidad Catolica,Universidad Católica,"Unificación automática por espacios, mayúsculas o tildes"
+1284,Equipo,Universidad Catolica,Universidad Católica,"Unificación automática por espacios, mayúsculas o tildes"
+1609,Equipo,Valerenga,Vålerenga,"Unificación automática por espacios, mayúsculas o tildes"
+2551,Equipo,FK Cukaricki,FK Čukarički,"Unificación automática por espacios, mayúsculas o tildes"
+1930,Equipo,Corum FK,Çorum FK,"Unificación automática por espacios, mayúsculas o tildes"

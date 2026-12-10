@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Aplicación local para consultar y gestionar nóminas de selecciones de fútbol.">
+  <title>Nóminas QA</title>
+  <link rel="stylesheet" href="/estilos.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="encabezado">
+    <div class="contenedor">
+      <p class="ceja">Gestión local de nóminas</p>
+      <h1>Nóminas QA</h1>
+      <p class="introduccion">Consulta y administra selecciones y jugadores en un solo lugar.</p>
+    </div>
+  </header>
+
+  <main class="contenedor contenido">
+    <nav class="pestanas" role="tablist" aria-label="Secciones principales" data-testid="pestanas-principales">
+      <button id="pestana-consultas" type="button" role="tab" aria-selected="true" aria-controls="panel-consultas" data-testid="pestana-consultas">Consultas</button>
+      <button id="pestana-selecciones" type="button" role="tab" aria-selected="false" aria-controls="panel-selecciones" data-testid="pestana-selecciones">Selecciones</button>
+      <button id="pestana-jugadores" type="button" role="tab" aria-selected="false" aria-controls="panel-jugadores" data-testid="pestana-jugadores">Jugadores</button>
+    </nav>
+
+    <p id="mensaje-exito" class="mensaje mensaje-exito" role="status" aria-live="polite" data-testid="msg-exito" hidden></p>
+    <p id="mensaje-error" class="mensaje mensaje-error" role="alert" data-testid="msg-error" hidden></p>
+
+    <section id="panel-consultas" role="tabpanel" aria-labelledby="pestana-consultas" data-testid="panel-consultas">
+      <h2>Consultas</h2>
+      <div class="acciones-formulario">
+        <button id="btn-consultar-estadisticas" type="button" data-testid="btn-consultar-estadisticas">Consultar estadísticas</button>
+      </div>
+      <p id="estado-estadisticas" class="texto-vacio" data-testid="estado-estadisticas">Presiona «Consultar estadísticas» para ver los datos generales.</p>
+      <div id="tarjetas-estadisticas" class="rejilla-estadisticas" data-testid="tarjetas-estadisticas" hidden></div>
+
+      <section class="panel panel-interior" aria-labelledby="titulo-busqueda">
+        <h3 id="titulo-busqueda">Buscar jugadores</h3>
+        <form id="formulario-busqueda" class="rejilla-formulario" data-testid="formulario-busqueda">
+          <div class="campo">
+            <label for="filtro-seleccion">Selección</label>
+            <select id="filtro-seleccion" data-testid="filtro-seleccion">
+              <option value="">Todas las selecciones</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="filtro-equipo">Equipo o club</label>
+            <input id="filtro-equipo" type="search" placeholder="Ejemplo: Barcelona" data-testid="filtro-equipo">
+          </div>
+          <div class="campo">
+            <label for="filtro-posicion">Posición</label>
+            <select id="filtro-posicion" data-testid="filtro-posicion">
+              <option value="">Todas las posiciones</option>
+              <option value="Portero">Portero</option>
+              <option value="Defensa">Defensa</option>
+              <option value="Volante">Volante</option>
+              <option value="Delantero">Delantero</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="filtro-texto">Nombre, equipo o selección</label>
+            <input id="filtro-texto" type="search" placeholder="Escribe para buscar" data-testid="filtro-texto">
+          </div>
+          <div class="acciones-formulario">
+            <button type="submit" data-testid="btn-buscar-jugadores">Buscar</button>
+            <button id="btn-limpiar-busqueda" class="boton-secundario" type="button" data-testid="btn-limpiar-busqueda">Limpiar filtros</button>
+          </div>
+        </form>
+
+        <div class="contenedor-tabla">
+          <table data-testid="tabla-resultados-consultas">
+            <thead>
+              <tr data-testid="fila-encabezado-consultas">
+                <th scope="col" data-testid="columna-resultado-jugador">Jugador</th>
+                <th scope="col" data-testid="columna-resultado-seleccion">Selección</th>
+                <th scope="col" data-testid="columna-resultado-posicion">Posición</th>
+                <th scope="col" data-testid="columna-resultado-edad">Edad</th>
+                <th scope="col" data-testid="columna-resultado-equipo">Equipo</th>
+                <th scope="col" data-testid="columna-resultado-estado">Estado</th>
+              </tr>
+            </thead>
+            <tbody id="resultados-busqueda" data-testid="filas-resultados-consultas"></tbody>
+          </table>
+        </div>
+        <nav id="paginacion-consultas" class="paginacion" aria-label="Paginación de consultas" data-testid="paginacion-consultas"></nav>
+        <p id="sin-resultados-consultas" class="texto-vacio" data-testid="sin-resultados-consultas">Presiona «Buscar» para consultar los jugadores.</p>
+      </section>
+    </section>
+
+    <section id="panel-selecciones" role="tabpanel" aria-labelledby="pestana-selecciones" data-testid="panel-selecciones" hidden>
+      <h2>Selecciones</h2>
+      <section class="panel" aria-labelledby="titulo-crear-seleccion">
+        <h3 id="titulo-crear-seleccion">Crear selección</h3>
+        <form id="formulario-crear-seleccion" class="formulario-en-linea" data-testid="formulario-crear-seleccion">
+          <div class="campo campo-flexible">
+            <label for="nombre-seleccion">Nombre de la selección</label>
+            <input id="nombre-seleccion" name="nombre" type="text" maxlength="100" required placeholder="Ejemplo: Colombia" data-testid="input-nombre-seleccion">
+          </div>
+          <button type="submit" data-testid="btn-crear-seleccion">Crear selección</button>
+        </form>
+      </section>
+      <div id="lista-selecciones" class="lista-selecciones" data-testid="lista-selecciones"></div>
+      <p id="sin-selecciones" class="texto-vacio" data-testid="sin-selecciones" hidden>No hay selecciones registradas.</p>
+    </section>
+
+    <section id="panel-jugadores" role="tabpanel" aria-labelledby="pestana-jugadores" data-testid="panel-jugadores" hidden>
+      <h2>Jugadores</h2>
+      <section class="panel" aria-labelledby="titulo-crear-jugador">
+        <h3 id="titulo-crear-jugador">Crear jugador</h3>
+        <form id="formulario-crear-jugador" class="rejilla-formulario" data-testid="formulario-crear-jugador">
+          <div class="campo">
+            <label for="jugador-seleccion">Selección</label>
+            <select id="jugador-seleccion" required data-testid="input-seleccion-jugador">
+              <option value="">Elige una selección</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="jugador-nombre">Nombre del jugador</label>
+            <input id="jugador-nombre" type="text" maxlength="120" required placeholder="Nombre y apellido" data-testid="input-nombre-jugador">
+          </div>
+          <div class="campo">
+            <label for="jugador-posicion">Posición</label>
+            <select id="jugador-posicion" required data-testid="input-posicion-jugador">
+              <option value="">Elige una posición</option>
+              <option value="Portero">Portero</option>
+              <option value="Defensa">Defensa</option>
+              <option value="Volante">Volante</option>
+              <option value="Delantero">Delantero</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="jugador-edad">Edad</label>
+            <input id="jugador-edad" type="number" min="15" max="45" step="1" required placeholder="Entre 15 y 45" data-testid="input-edad">
+          </div>
+          <div class="campo">
+            <label for="jugador-equipo">Equipo o club</label>
+            <input id="jugador-equipo" type="text" maxlength="120" required placeholder="Nombre del equipo" data-testid="input-equipo">
+          </div>
+          <div class="acciones-formulario">
+            <button type="submit" data-testid="btn-guardar-jugador">Guardar jugador</button>
+          </div>
+        </form>
+      </section>
+
+      <section id="panel-edicion-jugador" class="panel panel-edicion" aria-labelledby="titulo-edicion-jugador" data-testid="panel-edicion-jugador" hidden>
+        <h3 id="titulo-edicion-jugador">Editar jugador</h3>
+        <p>La selección y el nombre del jugador no se pueden cambiar.</p>
+        <form id="formulario-editar-jugador" class="rejilla-formulario" data-testid="formulario-editar-jugador">
+          <input id="id-edicion-jugador" type="hidden" data-testid="input-id-edicion-jugador">
+          <div class="campo">
+            <label for="edad-edicion-jugador">Edad</label>
+            <input id="edad-edicion-jugador" type="number" min="15" max="45" step="1" required data-testid="input-edad-edicion">
+          </div>
+          <div class="campo">
+            <label for="equipo-edicion-jugador">Equipo o club</label>
+            <input id="equipo-edicion-jugador" type="text" maxlength="120" required data-testid="input-equipo-edicion">
+          </div>
+          <div class="campo">
+            <label for="posicion-edicion-jugador">Posición</label>
+            <select id="posicion-edicion-jugador" required data-testid="input-posicion-edicion">
+              <option value="Portero">Portero</option>
+              <option value="Defensa">Defensa</option>
+              <option value="Volante">Volante</option>
+              <option value="Delantero">Delantero</option>
+            </select>
+          </div>
+          <div class="acciones-formulario">
+            <button type="submit" data-testid="btn-guardar-edicion-jugador">Guardar cambios</button>
+            <button id="btn-cancelar-edicion" class="boton-secundario" type="button" data-testid="btn-cancelar-edicion-jugador">Cancelar</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="panel panel-interior" aria-labelledby="titulo-listado-jugadores">
+        <h3 id="titulo-listado-jugadores">Jugadores registrados</h3>
+        <p id="estado-carga-jugadores" class="texto-vacio" data-testid="estado-carga-jugadores" hidden>Cargando jugadores...</p>
+        <div class="contenedor-tabla">
+          <table data-testid="tabla-jugadores">
+            <thead>
+              <tr data-testid="fila-encabezado-jugadores">
+                <th scope="col" data-testid="columna-jugador-nombre">Jugador</th>
+                <th scope="col" data-testid="columna-jugador-seleccion">Selección</th>
+                <th scope="col" data-testid="columna-jugador-posicion">Posición</th>
+                <th scope="col" data-testid="columna-jugador-edad">Edad</th>
+                <th scope="col" data-testid="columna-jugador-equipo">Equipo</th>
+                <th scope="col" data-testid="columna-jugador-estado">Estado</th>
+                <th scope="col" data-testid="columna-jugador-acciones">Acciones</th>
+              </tr>
+            </thead>
+            <tbody id="filas-jugadores" data-testid="filas-jugadores"></tbody>
+          </table>
+        </div>
+        <nav id="paginacion-jugadores" class="paginacion" aria-label="Paginación de jugadores" data-testid="paginacion-jugadores"></nav>
+        <p id="sin-jugadores" class="texto-vacio" data-testid="sin-jugadores" hidden>No se encontraron resultados.</p>
+      </section>
+    </section>
+  </main>
+
+  <footer class="pie-pagina">
+    <div class="contenedor">Aplicación local de gestión de nóminas.</div>
+  </footer>
+</body>
+</html>
