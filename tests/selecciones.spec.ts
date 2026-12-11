@@ -13,6 +13,11 @@ test('CP-005: crea una seleccion y rechaza su duplicado normalizado', async ({ p
   await page.getByTestId('btn-crear-seleccion').click();
   await expect(page.getByTestId('lista-selecciones')).toContainText('Benín');
 
+  await page.getByTestId('input-nombre-seleccion').fill('Benín');
+  await page.getByTestId('btn-crear-seleccion').click();
+  await expect(page.getByTestId('msg-error')).toContainText(/Ya existe|ya existe/);
+  await expect(page.getByTestId('lista-selecciones').getByText('Benín', { exact: true })).toHaveCount(1);
+
   await page.getByTestId('input-nombre-seleccion').fill('  BENIN  ');
   await page.getByTestId('btn-crear-seleccion').click();
   await expect(page.getByTestId('msg-error')).toContainText(/Ya existe|ya existe/);
