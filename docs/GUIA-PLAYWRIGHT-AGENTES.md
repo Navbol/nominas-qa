@@ -135,10 +135,14 @@ distintos solo si el equipo necesita una revisión independiente.
 
 ### 8. Integrar en CI y mantener
 
-Cuando las pruebas sean estables localmente, ejecutarlas en CI con un navegador
-headless. Mantener el conjunto corto y determinista; corregir selectores y datos
-de prueba cuando cambie la interfaz, y actualizar el PRD y las pruebas juntos
-cuando cambien los requisitos.
+El workflow `.github/workflows/ci.yml` ejecuta la suite con Chromium headless
+en cada push y en pull requests dirigidos a `main`. También admite ejecución
+manual desde GitHub Actions. Antes de integrar cambios, ejecutar localmente
+`npm run test:e2e:terminal` y revisar el resultado de CI.
+
+Mantener el conjunto corto y determinista; corregir selectores y datos de prueba
+cuando cambie la interfaz, y actualizar el PRD y las pruebas juntos cuando cambien
+los requisitos. El workflow actual es solo CI: no hay despliegue CD configurado.
 
 ## Criterios de terminado
 

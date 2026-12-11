@@ -132,7 +132,27 @@ docs/
 ## Validación
 
 La lista de comprobaciones manuales está en [`docs/PRD.md`](docs/PRD.md).
-La suite Playwright está configurada y se ejecuta con `npm run test:e2e`.
+La suite Playwright está configurada y se ejecuta localmente con `npm run test:e2e:terminal`.
+
+### CI en GitHub Actions
+
+El workflow [`.github/workflows/ci.yml`](.github/workflows/ci.yml) ejecuta la suite
+en cada push y en los pull requests dirigidos a `main`. También se puede iniciar
+manualmente desde GitHub Actions. El workflow instala Node.js 22, las dependencias
+y Chromium, ejecuta `npm run test:e2e:terminal` y guarda los reportes de Playwright
+como artefacto durante 14 días.
+
+Para iniciarlo manualmente con GitHub CLI, primero autentícate con `gh auth login`:
+
+```powershell
+gh workflow run ci.yml --ref main
+gh run list --workflow ci.yml --branch main --limit 5
+$runId = Read-Host "ID de ejecución mostrado por gh run list"
+gh run watch $runId
+```
+
+El workflow actual valida CI; no publica ni despliega la aplicación. CD requiere
+definir primero un destino de alojamiento y cómo persistir los datos JSON locales.
 
 ## Uso de los skills y agentes QA
 
