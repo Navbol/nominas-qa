@@ -334,15 +334,16 @@ td .acciones-fila {
   min-height: 42px;
   align-items: center;
   padding: 0.55rem 1rem;
-  border: 1px solid #8797a2;
+  border: 1px solid #145b43;
   border-radius: 0.45rem;
-  color: #243746;
-  background: #fff;
+  color: #fff;
+  background: #176b4f;
+  font-weight: 600;
   text-decoration: none;
 }
 
 .boton-descarga:hover {
-  background: #eaf0f3;
+  background: #10563e;
 }
 
 .boton-descarga:focus-visible {
