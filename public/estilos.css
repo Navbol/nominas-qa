@@ -322,6 +322,34 @@ td .acciones-fila {
   cursor: pointer;
 }
 
+.acciones-descarga {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-top: 0.75rem;
+}
+
+.boton-descarga {
+  display: inline-flex;
+  min-height: 42px;
+  align-items: center;
+  padding: 0.55rem 1rem;
+  border: 1px solid #8797a2;
+  border-radius: 0.45rem;
+  color: #243746;
+  background: #fff;
+  text-decoration: none;
+}
+
+.boton-descarga:hover {
+  background: #eaf0f3;
+}
+
+.boton-descarga:focus-visible {
+  outline: 3px solid #f0ad4e;
+  outline-offset: 2px;
+}
+
 .formulario-renombrar {
   display: flex;
   flex-wrap: wrap;

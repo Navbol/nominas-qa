@@ -1,6 +1,7 @@
 const rutaApi = '/api';
 const formatoEdad = new Intl.NumberFormat('es-CO', { maximumFractionDigits: 1 });
 const jugadoresPorPagina = 50;
+const posicionesOrdenadas = ['Portero', 'Defensa', 'Volante', 'Delantero'];
 let seleccionesActuales = [];
 let jugadoresActuales = [];
 let resultadosConsultaActuales = [];
@@ -334,7 +335,15 @@ function crearListaJugadoresSeleccion(seleccion, jugadores) {
       'data-testid': `sin-jugadores-seleccion-${seleccion.id}`
     }, 'No hay jugadores registrados.'));
   } else {
-    for (const jugador of jugadores) {
+    const jugadoresOrdenados = [...jugadores].sort((primero, segundo) => {
+      const ordenPrimero = posicionesOrdenadas.indexOf(primero.posicion);
+      const ordenSegundo = posicionesOrdenadas.indexOf(segundo.posicion);
+      const posicionPrimero = ordenPrimero < 0 ? posicionesOrdenadas.length : ordenPrimero;
+      const posicionSegundo = ordenSegundo < 0 ? posicionesOrdenadas.length : ordenSegundo;
+      return posicionPrimero - posicionSegundo
+        || primero.nombre.localeCompare(segundo.nombre, 'es');
+    });
+    for (const jugador of jugadoresOrdenados) {
       lista.append(crearElemento(
         'li',
         { 'data-testid': `jugador-seleccion-${seleccion.id}-${jugador.id}` },
@@ -376,6 +385,24 @@ function crearTarjetaSeleccion(seleccion) {
     { 'data-testid': `btn-ver-nomina-${seleccion.id}` },
     `Ver nómina (${seleccion.cantidad_jugadores} jugadores)`
   ));
+  const accionesDescarga = crearElemento('div', { clase: 'acciones-descarga' });
+  accionesDescarga.append(
+    crearElemento('a', {
+      clase: 'boton-descarga',
+      href: `${rutaApi}/selecciones/${seleccion.id}/descarga?formato=csv`,
+      download: '',
+      'aria-label': `Descargar nómina de ${seleccion.nombre} en CSV`,
+      'data-testid': `descargar-csv-seleccion-${seleccion.id}`
+    }, 'Descargar CSV'),
+    crearElemento('a', {
+      clase: 'boton-descarga',
+      href: `${rutaApi}/selecciones/${seleccion.id}/descarga?formato=xlsx`,
+      download: '',
+      'aria-label': `Descargar nómina de ${seleccion.nombre} en Excel`,
+      'data-testid': `descargar-excel-seleccion-${seleccion.id}`
+    }, 'Descargar Excel')
+  );
+  detalle.append(accionesDescarga);
   detalle.addEventListener('toggle', async () => {
     if (!detalle.open || detalle.dataset.cargada || detalle.dataset.cargando) {
       return;

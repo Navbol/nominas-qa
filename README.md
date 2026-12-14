@@ -52,9 +52,10 @@ Este comando no modifica `data/original/Nominas.xlsx`; sí reemplaza los archivo
 ## Funcionalidad
 
 - **Consultas:** los resultados aparecen solo al pulsar **Buscar**; mientras se consulta, los filtros se bloquean y el botón muestra el estado de carga. Las estadísticas se solicitan al pulsar **Consultar estadísticas**. **Limpiar filtros** borra resultados y cancela una búsqueda en curso sin volver a consultar.
-- **Selecciones:** ver el resumen de cada selección y abrir su nómina cuando se necesite; crear, renombrar y eliminar selecciones.
+- **Selecciones:** ver el resumen, abrir la nómina y descargarla completa en CSV o Excel (.xlsx); crear, renombrar y eliminar selecciones.
 - **Jugadores:** al abrir la pestaña se carga la primera página; consultar, crear, editar edad/equipo/posición o eliminar jugadores. Las tablas muestran 50 filas por página y permiten recorrer todos los registros.
-- Al abrir una nómina se muestran jugador, posición, edad, equipo y estado.
+- En **Selecciones**, abre **Ver nómina** para consultar todos los jugadores en orden de posición: Portero, Defensa, Volante y Delantero. Si hay varios en la misma posición, se ordenan alfabéticamente.
+- Desde esa nómina, **Descargar CSV** o **Descargar Excel** genera un archivo con todos los jugadores de esa selección y las columnas jugador, selección, posición, edad, equipo y estado.
 - En pantallas estrechas, la tabla muestra cada dato con su etiqueta para que el equipo y el estado no queden ocultos fuera del borde.
 - Las selecciones que no tienen exactamente 42 jugadores muestran una advertencia; la aplicación permite guardarlas.
 - Las reglas de validación se aplican tanto en la API como al guardar desde la interfaz.
@@ -67,6 +68,7 @@ Las rutas devuelven JSON. Los errores usan el formato `{ "error": "mensaje en es
 | Método | Ruta | Uso |
 |---|---|---|
 | GET | `/api/selecciones` | Lista selecciones, cantidades, promedios y jugadores. Acepta `incluir_jugadores=false` para pedir solo resúmenes. |
+| GET | `/api/selecciones/:id/descarga?formato=csv\|xlsx` | Descarga todos los jugadores de una selección en CSV o Excel (.xlsx). |
 | POST | `/api/selecciones` | Crea una selección. Acepta opcionalmente una lista `jugadores`. |
 | PUT | `/api/selecciones/:id` | Cambia el nombre de una selección. |
 | DELETE | `/api/selecciones/:id` | Elimina la selección y sus jugadores. |

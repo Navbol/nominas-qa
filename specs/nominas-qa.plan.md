@@ -105,16 +105,20 @@ Plan integral y trazable para validar la aplicación local Nóminas QA en http:/
     - expect: Confirmar elimina la selección y todos sus jugadores.
     - expect: La operación pide confirmación antes de enviar la solicitud.
 
-#### 2.3. CP-007. Abrir y revisar una nómina
+#### 2.3. CP-007. Ordenar y descargar una nómina
 
-**File:** `tests/selecciones/ver-nomina.spec.ts`
+**Files:** `tests/selecciones.spec.ts`, `tests/api.spec.ts`
 
 **Steps:**
   1. Pulsar Ver nómina en una selección con jugadores.
-    - expect: Se muestran jugador, posición, edad, equipo y estado.
-    - expect: La cantidad coincide con los jugadores asociados.
+    - expect: Se muestran todos los jugadores asociados, con nombre, posición, edad, equipo y estado.
+    - expect: El orden por posición es Portero, Defensa, Volante y Delantero; los nombres dentro de cada posición quedan en orden alfabético.
     - expect: Las edades y equipos ausentes se representan como incompletos si aplica.
-  2. Abrir una selección sin jugadores.
+  2. Descargar la nómina en CSV y Excel (.xlsx).
+    - expect: Cada archivo incluye todos los jugadores de la selección y las columnas Jugador, Selección, Posición, Edad, Equipo y Estado.
+    - expect: No se incluyen jugadores de otras selecciones.
+    - expect: Los nombres de archivo y tipos de contenido corresponden al formato solicitado.
+  3. Abrir una selección sin jugadores.
     - expect: Se muestra el estado vacío correspondiente.
     - expect: No se muestran jugadores de otras selecciones.
 

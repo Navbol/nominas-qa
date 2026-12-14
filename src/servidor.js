@@ -1,5 +1,6 @@
 const path = require('node:path');
 const aplicacionExpress = require('express');
+const JSZip = require('jszip');
 const { cargarDatos, cargarDatosLectura, guardarDatos } = require('./almacen_json');
 
 const aplicacion = aplicacionExpress();
@@ -157,6 +158,59 @@ function buscarJugadorPorId(datos, id) {
   return jugador ? obtenerJugador(datos, jugador) : null;
 }
 
+function filasNomina(seleccion, jugadores) {
+  return [
+    ['Jugador', 'Selección', 'Posición', 'Edad', 'Equipo', 'Estado'],
+    ...jugadores.map((jugador) => [
+      jugador.nombre,
+      seleccion.nombre,
+      jugador.posicion,
+      Number.isFinite(jugador.edad) ? jugador.edad : '',
+      jugador.equipo || '',
+      jugador.estado || ''
+    ])
+  ];
+}
+
+function escaparCampoCsv(valor) {
+  const texto = String(valor ?? '');
+  const seguro = /^[\t\r\n ]*[=+\-@]/.test(texto) ? `'${texto}` : texto;
+  return `"${seguro.replace(/"/g, '""')}"`;
+}
+
+function escaparXml(valor) {
+  return String(valor ?? '')
+    .replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\uFFFE\uFFFF]/g, '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&apos;');
+}
+
+async function crearLibroExcel(filas) {
+  const zip = new JSZip();
+  const letrasColumnas = ['A', 'B', 'C', 'D', 'E', 'F'];
+  const filasXml = filas.map((fila, indiceFila) => {
+    const numeroFila = indiceFila + 1;
+    const celdas = fila.map((valor, indiceColumna) => {
+      const referencia = `${letrasColumnas[indiceColumna]}${numeroFila}`;
+      if (typeof valor === 'number') {
+        return `<c r="${referencia}"><v>${valor}</v></c>`;
+      }
+      return `<c r="${referencia}" t="inlineStr"><is><t xml:space="preserve">${escaparXml(valor)}</t></is></c>`;
+    }).join('');
+    return `<row r="${numeroFila}">${celdas}</row>`;
+  }).join('');
+
+  zip.file('[Content_Types].xml', '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/worksheets/sheet1.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/></Types>');
+  zip.file('_rels/.rels', '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/></Relationships>');
+  zip.file('xl/workbook.xml', '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets><sheet name="Nómina" sheetId="1" r:id="rId1"/></sheets></workbook>');
+  zip.file('xl/_rels/workbook.xml.rels', '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet1.xml"/></Relationships>');
+  zip.file('xl/worksheets/sheet1.xml', `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><sheetData>${filasXml}</sheetData></worksheet>`);
+  return zip.generateAsync({ type: 'nodebuffer', compression: 'DEFLATE' });
+}
+
 aplicacion.use(aplicacionExpress.json({ limit: '1mb' }));
 aplicacion.use(aplicacionExpress.static(rutaPublica));
 
@@ -165,6 +219,33 @@ aplicacion.get('/api/selecciones', (solicitud, respuesta) => {
   const incluirJugadores = solicitud.query.incluir_jugadores !== 'false';
   const selecciones = crearResumenesSelecciones(datos, incluirJugadores);
   respuesta.status(200).json(selecciones);
+});
+
+aplicacion.get('/api/selecciones/:id/descarga', async (solicitud, respuesta) => {
+  const formato = solicitud.query.formato;
+  if (formato !== 'csv' && formato !== 'xlsx') {
+    return respuesta.status(400).json({ error: 'El formato debe ser csv o xlsx.' });
+  }
+  const datos = cargarDatosLectura();
+  const seleccion = datos.selecciones.find((elemento) => elemento.id === Number(solicitud.params.id));
+  if (!seleccion) {
+    return respuesta.status(404).json({ error: 'No se encontró la selección.' });
+  }
+  const jugadores = datos.jugadores
+    .filter((jugador) => jugador.seleccion_id === seleccion.id)
+    .sort((primero, segundo) => primero.nombre.localeCompare(segundo.nombre, 'es'));
+  const filas = filasNomina(seleccion, jugadores);
+  const nombreArchivo = normalizarClave(seleccion.nombre).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
+    || String(seleccion.id);
+  respuesta.set('Content-Disposition', `attachment; filename="nomina-${nombreArchivo}.${formato}"`);
+  if (formato === 'csv') {
+    const contenido = `\uFEFF${filas.map((fila) => fila.map(escaparCampoCsv).join(',')).join('\r\n')}`;
+    return respuesta.status(200).type('text/csv').send(contenido);
+  }
+  const contenido = await crearLibroExcel(filas);
+  return respuesta.status(200)
+    .type('application/vnd.openxmlformats-officedocument.spreadsheetml.sheet')
+    .send(contenido);
 });
 
 aplicacion.post('/api/selecciones', (solicitud, respuesta) => {

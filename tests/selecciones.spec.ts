@@ -47,3 +47,52 @@ test('CP-006: elimina una seleccion y sus jugadores', async ({ page }) => {
   await page.getByTestId('pestana-jugadores').click();
   await expect(page.getByTestId('tabla-jugadores')).not.toContainText('Ejemplo Uno');
 });
+
+test('muestra descargas CSV y Excel para la nómina consultada', async ({ page }) => {
+  await page.goto('/');
+  await page.getByTestId('pestana-selecciones').click();
+  await page.getByTestId('btn-ver-nomina-1').click();
+  await expect(page.getByTestId('lista-jugadores-seleccion-1')).toBeVisible();
+  await expect(page.getByTestId('descargar-csv-seleccion-1')).toBeVisible();
+  await expect(page.getByTestId('descargar-excel-seleccion-1')).toBeVisible();
+
+  const descargaCsvPendiente = page.waitForEvent('download');
+  await page.getByTestId('descargar-csv-seleccion-1').click();
+  expect((await descargaCsvPendiente).suggestedFilename()).toBe('nomina-argentina.csv');
+
+  const descargaExcelPendiente = page.waitForEvent('download');
+  await page.getByTestId('descargar-excel-seleccion-1').click();
+  expect((await descargaExcelPendiente).suggestedFilename()).toBe('nomina-argentina.xlsx');
+});
+
+test('ordena la nómina por portero, defensa, volante y delantero', async ({ page }) => {
+  const jugadores = [
+    { nombre: 'Alfa Delantero', posicion: 'Delantero' },
+    { nombre: 'Bravo Volante', posicion: 'Volante' },
+    { nombre: 'Zulu Defensa', posicion: 'Defensa' }
+  ];
+  for (const jugador of jugadores) {
+    const respuesta = await page.request.post('/api/jugadores', {
+      data: {
+        seleccion_id: 1,
+        ...jugador,
+        edad: 24,
+        equipo: 'Club de prueba'
+      }
+    });
+    expect(respuesta.status()).toBe(201);
+  }
+
+  await page.goto('/');
+  await page.getByTestId('pestana-selecciones').click();
+  await page.getByTestId('btn-ver-nomina-1').click();
+  const listado = page.getByTestId('lista-jugadores-seleccion-1');
+  await expect(listado).toBeVisible();
+  const jugadoresVisibles = await listado.locator('li').allTextContents();
+  expect(jugadoresVisibles.map((jugador) => jugador.split(' · ')[1])).toEqual([
+    'Portero',
+    'Defensa',
+    'Volante',
+    'Delantero'
+  ]);
+});

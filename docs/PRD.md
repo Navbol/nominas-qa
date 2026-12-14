@@ -45,7 +45,7 @@ La tabla de resultados debe permanecer vacía hasta que se pulse **Buscar**. La 
 
 ### RF-05. Gestión de selecciones
 
-La pestaña **Selecciones** debe mostrar cada selección, su cantidad de jugadores y su promedio de edad. Al abrir la nómina de una selección, muestra sus jugadores con posición, edad, equipo y estado. Debe permitir crear, renombrar y eliminar selecciones. La interfaz solicita confirmación antes de eliminarlas.
+La pestaña **Selecciones** debe mostrar cada selección, su cantidad de jugadores y su promedio de edad. Al abrir la nómina de una selección, muestra todos sus jugadores con nombre, posición, edad, equipo y estado. Los jugadores se ordenan por posición (Portero, Defensa, Volante y Delantero), y alfabéticamente por nombre dentro de cada posición. Debe permitir crear, renombrar y eliminar selecciones. La interfaz solicita confirmación antes de eliminarlas.
 
 ### RF-06. Advertencia por cantidad de jugadores
 
@@ -80,6 +80,12 @@ La pestaña **Jugadores** debe mostrar jugador, selección, posición, edad, equ
 ### RF-12. Mensajes y respuestas HTTP
 
 Los mensajes de interfaz, del servidor, de los scripts y de la API están en español. Los errores de API tienen forma `{ "error": "mensaje en español" }`. Se usan `200` para consultas y cambios correctos, `201` para creaciones, `400` para datos inválidos, `404` para recursos inexistentes y `409` para duplicados.
+
+### RF-13. Descarga de nóminas
+
+Al consultar la nómina de una selección, la interfaz debe ofrecer descargas en CSV y Excel (.xlsx). Ambos archivos contienen a todos los jugadores asociados a esa selección, sin limitarse a los registros visibles en pantalla, y las columnas Jugador, Selección, Posición, Edad, Equipo y Estado. El CSV debe abrir correctamente con caracteres en español.
+
+`GET /api/selecciones/:id/descarga?formato=csv|xlsx` genera la descarga solicitada; responde `400` si el formato no es compatible y `404` si no existe la selección.
 
 ## Reglas de negocio
 
@@ -199,6 +205,14 @@ Los jugadores sin una edad numérica válida o con una edad fuera de 15–45 no 
 **Cuando** consulto la API  
 **Entonces** recibo el código `400`, `409` o `404` que corresponde y un JSON con un mensaje en español.
 
+### CA-14. Orden y descarga de una nómina
+
+**Dado** que consulto una selección con jugadores de varias posiciones
+
+**Cuando** abro su nómina
+
+**Entonces** veo todos los jugadores ordenados por Portero, Defensa, Volante y Delantero, con orden alfabético dentro de cada posición; puedo descargar todos los jugadores de esa selección en CSV o Excel (.xlsx), con las columnas Jugador, Selección, Posición, Edad, Equipo y Estado.
+
 ## Comprobaciones manuales
 
 1. Ejecutar `npm run seed` y confirmar el número de selecciones y jugadores cargados.
@@ -211,3 +225,5 @@ Los jugadores sin una edad numérica válida o con una edad fuera de 15–45 no 
 8. Crear un jugador válido y probar edad, posición, equipo y duplicados inválidos.
 9. Editar edad, equipo y posición; comprobar que no se puede cambiar la selección.
 10. Borrar jugadores y selecciones; aceptar las confirmaciones y comprobar la eliminación en cascada.
+11. Abrir una nómina con varias posiciones y confirmar el orden Portero, Defensa, Volante y Delantero.
+12. Descargar una nómina en CSV y Excel y comprobar que ambos archivos contienen todos los jugadores y sus columnas.
